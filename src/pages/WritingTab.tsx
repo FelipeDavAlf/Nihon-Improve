@@ -2,6 +2,12 @@ import React, { useMemo, useState } from 'react';
 import { CheckCircle2, Play, Trophy, X, XCircle } from 'lucide-react';
 import kanaRaw from '../data/kana.json';
 import kanjiRaw from '../data/kanji.json';
+import { useProgress } from '../context/ProgressContext';
+import {
+  triggerCelebrationHaptic,
+  triggerErrorHaptic,
+  triggerSuccessHaptic,
+} from '../utils/haptics';
 import {
   generateKanaGroupQuiz,
   type KanaQuizQuestion,
@@ -27,6 +33,8 @@ const CATEGORY_LABELS: Record<KanaGroupCategory | 'all', string> = {
 };
 
 export const WritingTab: React.FC = () => {
+  const { progress } = useProgress();
+  const { hapticsEnabled } = progress.settings;
   const [subTab, setSubTab] = useState<WritingSubTab>('hiragana');
   const [categoryFilter, setCategoryFilter] = useState<KanaGroupCategory | 'all'>('all');
   const [selectedKanji, setSelectedKanji] = useState<KanjiItem | null>(null);
@@ -68,7 +76,10 @@ export const WritingTab: React.FC = () => {
     const current = quizQuestions[quizIndex];
     setQuizSelected(option);
     if (option === current.target.romaji) {
+      triggerSuccessHaptic(hapticsEnabled);
       setQuizCorrectCount((c) => c + 1);
+    } else {
+      triggerErrorHaptic(hapticsEnabled);
     }
   };
 
@@ -78,6 +89,7 @@ export const WritingTab: React.FC = () => {
       setQuizIndex((i) => i + 1);
       setQuizSelected(null);
     } else {
+      triggerCelebrationHaptic(hapticsEnabled);
       setQuizFinished(true);
     }
   };

@@ -1,0 +1,500 @@
+{
+    "id": 6,
+    "title": "Lección 6: Verbos Transitivos e Invitaciones",
+    "description": "Objeto directo (を), lugar de acción (で), なん vs なに, Vませんか y Vましょう",
+    "vocabulary": [
+        {
+            "id": "l6_v1",
+            "jp": "たべます",
+            "kanji": "食べます",
+            "romaji": "tabemasu",
+            "es": "comer",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v2",
+            "jp": "のみます",
+            "kanji": "飲みます",
+            "romaji": "nomimasu",
+            "es": "beber",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v3",
+            "jp": "すいます",
+            "kanji": "吸います",
+            "romaji": "suimasu",
+            "es": "fumar",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v4",
+            "jp": "みます",
+            "kanji": "見ます",
+            "romaji": "mimasu",
+            "es": "ver / mirar",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v5",
+            "jp": "ききます",
+            "kanji": "聞きます",
+            "romaji": "kikimasu",
+            "es": "escuchar / oír",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v6",
+            "jp": "よみます",
+            "kanji": "読みます",
+            "romaji": "yomimasu",
+            "es": "leer",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v7",
+            "jp": "かきます",
+            "kanji": "書きます",
+            "romaji": "kakimasu",
+            "es": "escribir",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v8",
+            "jp": "かいます",
+            "kanji": "買います",
+            "romaji": "kaimasu",
+            "es": "comprar",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v9",
+            "jp": "とります",
+            "kanji": "撮ります",
+            "romaji": "torimasu",
+            "es": "tomar (una foto)",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v10",
+            "jp": "します",
+            "kanji": "",
+            "romaji": "shimasu",
+            "es": "hacer / jugar",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v11",
+            "jp": "あいます",
+            "kanji": "会います",
+            "romaji": "aimasu",
+            "es": "encontrarse con alguien",
+            "category": "verbo"
+        },
+        {
+            "id": "l6_v12",
+            "jp": "ごはん",
+            "kanji": "",
+            "romaji": "gohan",
+            "es": "arroz / comida",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v13",
+            "jp": "あさごはん",
+            "kanji": "朝ごはん",
+            "romaji": "asagohan",
+            "es": "desayuno",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v14",
+            "jp": "ひるごはん",
+            "kanji": "昼ごはん",
+            "romaji": "hirugohan",
+            "es": "comida / almuerzo",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v15",
+            "jp": "ばんごはん",
+            "kanji": "晩ごはん",
+            "romaji": "bangohan",
+            "es": "cena",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v16",
+            "jp": "パン",
+            "kanji": "",
+            "romaji": "pan",
+            "es": "pan",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v17",
+            "jp": "たまご",
+            "kanji": "卵",
+            "romaji": "tamago",
+            "es": "huevo",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v18",
+            "jp": "にく",
+            "kanji": "肉",
+            "romaji": "niku",
+            "es": "carne",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v19",
+            "jp": "さかな",
+            "kanji": "魚",
+            "romaji": "sakana",
+            "es": "pescado",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v20",
+            "jp": "やさい",
+            "kanji": "野菜",
+            "romaji": "yasai",
+            "es": "verduras",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v21",
+            "jp": "くだもの",
+            "kanji": "果物",
+            "romaji": "kudamono",
+            "es": "frutas",
+            "category": "comida"
+        },
+        {
+            "id": "l6_v22",
+            "jp": "みず",
+            "kanji": "水",
+            "romaji": "mizu",
+            "es": "agua",
+            "category": "bebida"
+        },
+        {
+            "id": "l6_v23",
+            "jp": "おちゃ",
+            "kanji": "お茶",
+            "romaji": "ocha",
+            "es": "té verde",
+            "category": "bebida"
+        },
+        {
+            "id": "l6_v24",
+            "jp": "こうちゃ",
+            "kanji": "紅茶",
+            "romaji": "koucha",
+            "es": "té negro",
+            "category": "bebida"
+        },
+        {
+            "id": "l6_v25",
+            "jp": "ぎゅうにゅう",
+            "kanji": "牛乳",
+            "romaji": "gyuunyuu",
+            "es": "leche",
+            "category": "bebida"
+        },
+        {
+            "id": "l6_v26",
+            "jp": "ジュース",
+            "kanji": "",
+            "romaji": "juusu",
+            "es": "jugo",
+            "category": "bebida"
+        },
+        {
+            "id": "l6_v27",
+            "jp": "ビール",
+            "kanji": "",
+            "romaji": "biiru",
+            "es": "cerveza",
+            "category": "bebida"
+        },
+        {
+            "id": "l6_v28",
+            "jp": "えいが",
+            "kanji": "映画",
+            "romaji": "eiga",
+            "es": "película",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l6_v29",
+            "jp": "てがみ",
+            "kanji": "手紙",
+            "romaji": "tegami",
+            "es": "carta",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l6_v30",
+            "jp": "しゃしん",
+            "kanji": "写真",
+            "romaji": "shashin",
+            "es": "foto",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l6_v31",
+            "jp": "みせ",
+            "kanji": "店",
+            "romaji": "mise",
+            "es": "tienda",
+            "category": "lugar"
+        },
+        {
+            "id": "l6_v32",
+            "jp": "レストラン",
+            "kanji": "",
+            "romaji": "resutoran",
+            "es": "restaurante",
+            "category": "lugar"
+        },
+        {
+            "id": "l6_v33",
+            "jp": "にわ",
+            "kanji": "庭",
+            "romaji": "niwa",
+            "es": "jardín",
+            "category": "lugar"
+        },
+        {
+            "id": "l6_v34",
+            "jp": "しゅくだい",
+            "kanji": "宿題",
+            "romaji": "shukudai",
+            "es": "tarea",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l6_v35",
+            "jp": "サッカー",
+            "kanji": "",
+            "romaji": "sakkaa",
+            "es": "fútbol",
+            "category": "deporte"
+        },
+        {
+            "id": "l6_v36",
+            "jp": "いっしょに",
+            "kanji": "一緒に",
+            "romaji": "issho ni",
+            "es": "juntos",
+            "category": "adverbio"
+        },
+        {
+            "id": "l6_v37",
+            "jp": "ちょっと",
+            "kanji": "",
+            "romaji": "chotto",
+            "es": "un poco",
+            "category": "adverbio"
+        },
+        {
+            "id": "l6_v38",
+            "jp": "いつも",
+            "kanji": "",
+            "romaji": "itsumo",
+            "es": "siempre",
+            "category": "adverbio"
+        },
+        {
+            "id": "l6_v39",
+            "jp": "ときどき",
+            "kanji": "時々",
+            "romaji": "tokidoki",
+            "es": "de vez en cuando",
+            "category": "adverbio"
+        },
+        {
+            "id": "l6_v40",
+            "jp": "それから",
+            "kanji": "",
+            "romaji": "sorekara",
+            "es": "y después",
+            "category": "conector"
+        },
+        {
+            "id": "l6_v41",
+            "jp": "いいですね",
+            "kanji": "",
+            "romaji": "ii desu ne",
+            "es": "buena idea",
+            "category": "expresión"
+        },
+        {
+            "id": "l6_v42",
+            "jp": "わかりました",
+            "kanji": "分かりました",
+            "romaji": "wakarimashita",
+            "es": "entendido",
+            "category": "expresión"
+        }
+    ],
+    "grammarNotes": [
+        {
+            "pattern": "S を V (transitivo)",
+            "summary": "La partícula を (pronunciada 'o') marca el objeto directo de la acción: ジュースをのみます."
+        },
+        {
+            "pattern": "S (lugar) で V",
+            "summary": "で después de un lugar indica el sitio donde ocurre la acción: えきでしんぶんをかいます."
+        },
+        {
+            "pattern": "なん vs なに",
+            "summary": "Se usa なん antes de です, の, contadores (なんさい) o sonidos t/d/n. En los demás casos se usa なに (なにをかいますか)."
+        },
+        {
+            "pattern": "Vませんか / Vましょう",
+            "summary": "Vませんか sirve para invitar cortésmente ('¿no quieres...?'). Vましょう propone con entusiasmo o acepta ('¡hagámoslo!')."
+        }
+    ],
+    "sentences": [
+        {
+            "id": "l6_s1",
+            "es": "Tomo jugo.",
+            "jp_blocks": [
+                "ジュース",
+                "を",
+                "のみます"
+            ],
+            "distractors": [
+                "は",
+                "で",
+                "たべます"
+            ],
+            "romaji": "juusu wo nomimasu",
+            "focus": "particula_wo"
+        },
+        {
+            "id": "l6_s2",
+            "es": "Compro el periódico en la estación.",
+            "jp_blocks": [
+                "えき",
+                "で",
+                "しんぶん",
+                "を",
+                "かいます"
+            ],
+            "distractors": [
+                "へ",
+                "に",
+                "よみます"
+            ],
+            "romaji": "eki de shinbun wo kaimasu",
+            "focus": "lugar_de_accion"
+        },
+        {
+            "id": "l6_s3",
+            "es": "¿Qué vas a comprar?",
+            "jp_blocks": [
+                "なに",
+                "を",
+                "かいます",
+                "か"
+            ],
+            "distractors": [
+                "なん",
+                "は",
+                "で"
+            ],
+            "romaji": "nani wo kaimasu ka",
+            "focus": "nani_vs_nan"
+        },
+        {
+            "id": "l6_s4",
+            "es": "¿No quieres ir juntos a Kioto?",
+            "jp_blocks": [
+                "いっしょに",
+                "きょうと",
+                "へ",
+                "いきませんか"
+            ],
+            "distractors": [
+                "いきます",
+                "で",
+                "を"
+            ],
+            "romaji": "issho ni kyouto e ikimasen ka",
+            "focus": "invitacion_masenka"
+        },
+        {
+            "id": "l6_s5",
+            "es": "Descansemos un poco.",
+            "jp_blocks": [
+                "ちょっと",
+                "やすみましょう"
+            ],
+            "distractors": [
+                "やすみます",
+                "やすみません",
+                "いっしょに"
+            ],
+            "romaji": "chotto yasumimashou",
+            "focus": "propuesta_mashou"
+        }
+    ],
+    "fillBlanks": [
+        {
+            "id": "l6_f1",
+            "prompt_jp": "レストラン ___ ひるごはんをたべます。",
+            "prompt_es": "Como el almuerzo en el restaurante.",
+            "answer": "で",
+            "options": [
+                "で",
+                "へ",
+                "を",
+                "と"
+            ],
+            "explanation": "で indica el lugar donde se realiza una acción."
+        },
+        {
+            "id": "l6_f2",
+            "prompt_jp": "まいにち しゅくだい ___ します。",
+            "prompt_es": "Todos los días hago la tarea.",
+            "answer": "を",
+            "options": [
+                "を",
+                "は",
+                "に",
+                "で"
+            ],
+            "explanation": "を marca el objeto directo del verbo します."
+        },
+        {
+            "id": "l6_f3",
+            "prompt_jp": "いっしょに ひるごはんを ___ か。ええ、たべましょう。",
+            "prompt_es": "¿No quieres comer juntos? Sí, comamos.",
+            "answer": "たべません",
+            "options": [
+                "たべません",
+                "たべます",
+                "たべました",
+                "たべましょう"
+            ],
+            "explanation": "Para invitar a alguien a hacer algo se usa Vませんか."
+        },
+        {
+            "id": "l6_f4",
+            "prompt_jp": "___ をかいますか。",
+            "prompt_es": "¿Qué vas a comprar?",
+            "answer": "なに",
+            "options": [
+                "なに",
+                "なん",
+                "どこ",
+                "いつ"
+            ],
+            "explanation": "Antes de la partícula を se usa なに."
+        }
+    ]
+}

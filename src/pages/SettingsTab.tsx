@@ -7,8 +7,10 @@ import {
   Sun,
   Trash2,
   Upload,
+  Vibrate,
 } from 'lucide-react';
 import { useProgress } from '../context/ProgressContext';
+import { triggerLightTapHaptic } from '../utils/haptics';
 import type { ReadingMode } from '../types/curriculum';
 
 const READING_MODES: Array<{ id: ReadingMode; label: string; example: string }> = [
@@ -174,6 +176,46 @@ export const SettingsTab: React.FC = () => {
             <span
               className={`absolute left-0.5 top-0.5 h-6 w-6 rounded-full bg-white shadow transition-transform ${
                 isDark ? 'translate-x-5' : 'translate-x-0'
+              }`}
+            />
+          </button>
+        </div>
+
+        <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-4 dark:border-slate-800">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-emerald-400">
+              <Vibrate className="h-5 w-5" />
+            </div>
+            <div>
+              <p className="text-sm font-bold text-slate-900 dark:text-white">
+                Vibración táctil
+              </p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Feedback al acertar, fallar o seleccionar
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            role="switch"
+            aria-checked={progress.settings.hapticsEnabled}
+            onClick={() => {
+              const nextValue = !progress.settings.hapticsEnabled;
+              updateSettings({ hapticsEnabled: nextValue });
+              if (nextValue) {
+                void triggerLightTapHaptic(true);
+              }
+            }}
+            className={`relative h-7 w-12 shrink-0 rounded-full transition-colors ${
+              progress.settings.hapticsEnabled
+                ? 'bg-emerald-500'
+                : 'bg-slate-300 dark:bg-slate-700'
+            }`}
+          >
+            <span
+              className={`absolute left-0.5 top-0.5 h-6 w-6 rounded-full bg-white shadow transition-transform ${
+                progress.settings.hapticsEnabled ? 'translate-x-5' : 'translate-x-0'
               }`}
             />
           </button>

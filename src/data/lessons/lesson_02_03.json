@@ -1,0 +1,653 @@
+{
+    "id": 2,
+    "title": "Lecciones 2 y 3: Demostrativos y Lugares",
+    "description": "Sistema こ・そ・あ・ど, objetos cotidianos, lugares, precios y compras",
+    "vocabulary": [
+        {
+            "id": "l2_v1",
+            "jp": "これ",
+            "kanji": "",
+            "romaji": "kore",
+            "es": "esto (cerca del hablante)",
+            "category": "demostrativo"
+        },
+        {
+            "id": "l2_v2",
+            "jp": "それ",
+            "kanji": "",
+            "romaji": "sore",
+            "es": "eso (cerca del oyente)",
+            "category": "demostrativo"
+        },
+        {
+            "id": "l2_v3",
+            "jp": "あれ",
+            "kanji": "",
+            "romaji": "are",
+            "es": "aquello (lejos de ambos)",
+            "category": "demostrativo"
+        },
+        {
+            "id": "l2_v4",
+            "jp": "この",
+            "kanji": "",
+            "romaji": "kono",
+            "es": "este / esta (+ sustantivo)",
+            "category": "demostrativo"
+        },
+        {
+            "id": "l2_v5",
+            "jp": "その",
+            "kanji": "",
+            "romaji": "sono",
+            "es": "ese / esa (+ sustantivo)",
+            "category": "demostrativo"
+        },
+        {
+            "id": "l2_v6",
+            "jp": "あの",
+            "kanji": "",
+            "romaji": "ano",
+            "es": "aquel / aquella (+ sustantivo)",
+            "category": "demostrativo"
+        },
+        {
+            "id": "l2_v7",
+            "jp": "ほん",
+            "kanji": "本",
+            "romaji": "hon",
+            "es": "libro",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v8",
+            "jp": "じしょ",
+            "kanji": "辞書",
+            "romaji": "jisho",
+            "es": "diccionario",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v9",
+            "jp": "ざっし",
+            "kanji": "雑誌",
+            "romaji": "zasshi",
+            "es": "revista",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v10",
+            "jp": "しんぶん",
+            "kanji": "新聞",
+            "romaji": "shinbun",
+            "es": "periódico",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v11",
+            "jp": "ノート",
+            "kanji": "",
+            "romaji": "nooto",
+            "es": "libreta / cuaderno",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v12",
+            "jp": "てちょう",
+            "kanji": "手帳",
+            "romaji": "techou",
+            "es": "agenda",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v13",
+            "jp": "めいし",
+            "kanji": "名刺",
+            "romaji": "meishi",
+            "es": "tarjeta de presentación",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v14",
+            "jp": "えんぴつ",
+            "kanji": "鉛筆",
+            "romaji": "enpitsu",
+            "es": "lápiz",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v15",
+            "jp": "ボールペン",
+            "kanji": "",
+            "romaji": "boorupen",
+            "es": "bolígrafo",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v16",
+            "jp": "かぎ",
+            "kanji": "鍵",
+            "romaji": "kagi",
+            "es": "llave",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v17",
+            "jp": "とけい",
+            "kanji": "時計",
+            "romaji": "tokei",
+            "es": "reloj",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v18",
+            "jp": "かさ",
+            "kanji": "傘",
+            "romaji": "kasa",
+            "es": "paraguas",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v19",
+            "jp": "かばん",
+            "kanji": "",
+            "romaji": "kaban",
+            "es": "mochila / bolso",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v20",
+            "jp": "テレビ",
+            "kanji": "",
+            "romaji": "terebi",
+            "es": "televisión",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v21",
+            "jp": "カメラ",
+            "kanji": "",
+            "romaji": "kamera",
+            "es": "cámara",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v22",
+            "jp": "コンピューター",
+            "kanji": "",
+            "romaji": "konpyuutaa",
+            "es": "computadora",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v23",
+            "jp": "じどうしゃ",
+            "kanji": "自動車",
+            "romaji": "jidousha",
+            "es": "automóvil",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v24",
+            "jp": "つくえ",
+            "kanji": "机",
+            "romaji": "tsukue",
+            "es": "escritorio",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v25",
+            "jp": "いす",
+            "kanji": "",
+            "romaji": "isu",
+            "es": "silla",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v26",
+            "jp": "コーヒー",
+            "kanji": "",
+            "romaji": "koohii",
+            "es": "café",
+            "category": "comida"
+        },
+        {
+            "id": "l2_v27",
+            "jp": "えいご",
+            "kanji": "英語",
+            "romaji": "eigo",
+            "es": "inglés",
+            "category": "idioma"
+        },
+        {
+            "id": "l2_v28",
+            "jp": "にほんご",
+            "kanji": "日本語",
+            "romaji": "nihongo",
+            "es": "japonés",
+            "category": "idioma"
+        },
+        {
+            "id": "l2_v29",
+            "jp": "ちがいます",
+            "kanji": "違います",
+            "romaji": "chigaimasu",
+            "es": "no, no es así",
+            "category": "expresión"
+        },
+        {
+            "id": "l2_v30",
+            "jp": "そうですか",
+            "kanji": "",
+            "romaji": "sou desu ka",
+            "es": "¿ah, sí? / ya veo",
+            "category": "expresión"
+        },
+        {
+            "id": "l2_v31",
+            "jp": "ここ",
+            "kanji": "",
+            "romaji": "koko",
+            "es": "aquí",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v32",
+            "jp": "そこ",
+            "kanji": "",
+            "romaji": "soko",
+            "es": "ahí",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v33",
+            "jp": "あそこ",
+            "kanji": "",
+            "romaji": "asoko",
+            "es": "allá",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v34",
+            "jp": "どこ",
+            "kanji": "",
+            "romaji": "doko",
+            "es": "dónde",
+            "category": "interrogativo"
+        },
+        {
+            "id": "l2_v35",
+            "jp": "こちら",
+            "kanji": "",
+            "romaji": "kochira",
+            "es": "por aquí (cortés)",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v36",
+            "jp": "そちら",
+            "kanji": "",
+            "romaji": "sochira",
+            "es": "por ahí (cortés)",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v37",
+            "jp": "あちら",
+            "kanji": "",
+            "romaji": "achira",
+            "es": "por allá (cortés)",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v38",
+            "jp": "どちら",
+            "kanji": "",
+            "romaji": "dochira",
+            "es": "por dónde / cuál (cortés)",
+            "category": "interrogativo"
+        },
+        {
+            "id": "l2_v39",
+            "jp": "きょうしつ",
+            "kanji": "教室",
+            "romaji": "kyoushitsu",
+            "es": "salón de clase",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v40",
+            "jp": "しょくどう",
+            "kanji": "食堂",
+            "romaji": "shokudou",
+            "es": "comedor",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v41",
+            "jp": "じむしょ",
+            "kanji": "事務所",
+            "romaji": "jimusho",
+            "es": "oficina",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v42",
+            "jp": "かいぎしつ",
+            "kanji": "会議室",
+            "romaji": "kaigishitsu",
+            "es": "sala de juntas",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v43",
+            "jp": "うけつけ",
+            "kanji": "受付",
+            "romaji": "uketsuke",
+            "es": "recepción",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v44",
+            "jp": "へや",
+            "kanji": "部屋",
+            "romaji": "heya",
+            "es": "habitación",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v45",
+            "jp": "トイレ",
+            "kanji": "",
+            "romaji": "toire",
+            "es": "baño",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v46",
+            "jp": "かいだん",
+            "kanji": "階段",
+            "romaji": "kaidan",
+            "es": "escalera",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v47",
+            "jp": "エレベーター",
+            "kanji": "",
+            "romaji": "erebeetaa",
+            "es": "elevador",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v48",
+            "jp": "くに",
+            "kanji": "国",
+            "romaji": "kuni",
+            "es": "país",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v49",
+            "jp": "かいしゃ",
+            "kanji": "会社",
+            "romaji": "kaisha",
+            "es": "empresa",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v50",
+            "jp": "うち",
+            "kanji": "",
+            "romaji": "uchi",
+            "es": "casa",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v51",
+            "jp": "でんわ",
+            "kanji": "電話",
+            "romaji": "denwa",
+            "es": "teléfono",
+            "category": "objeto"
+        },
+        {
+            "id": "l2_v52",
+            "jp": "くつ",
+            "kanji": "靴",
+            "romaji": "kutsu",
+            "es": "zapatos",
+            "category": "ropa"
+        },
+        {
+            "id": "l2_v53",
+            "jp": "ネクタイ",
+            "kanji": "",
+            "romaji": "nekutai",
+            "es": "corbata",
+            "category": "ropa"
+        },
+        {
+            "id": "l2_v54",
+            "jp": "うりば",
+            "kanji": "売り場",
+            "romaji": "uriba",
+            "es": "sección / pasillo de venta",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v55",
+            "jp": "ちか",
+            "kanji": "地下",
+            "romaji": "chika",
+            "es": "sótano",
+            "category": "lugar"
+        },
+        {
+            "id": "l2_v56",
+            "jp": "いくら",
+            "kanji": "",
+            "romaji": "ikura",
+            "es": "cuánto cuesta",
+            "category": "interrogativo"
+        }
+    ],
+    "grammarNotes": [
+        {
+            "pattern": "これ / それ / あれ vs この / その / あの",
+            "summary": "これ・それ・あれ funcionan solos como sustantivos. この・その・あの siempre van pegados antes de un sustantivo."
+        },
+        {
+            "pattern": "S1 の S2 (tema o pertenencia)",
+            "summary": "S1 aclara de qué trata S2 (コンピューターのほん) o a quién pertenece (わたしのほん). S2 puede omitirse si es obvio."
+        },
+        {
+            "pattern": "ここ / そこ / あそこ vs こちら / そちら / あちら",
+            "summary": "Indican lugar. La serie ちら indica orientación y también es la forma más cortés para lugares, países o empresas."
+        },
+        {
+            "pattern": "どこの S",
+            "summary": "Se usa para preguntar de dónde (país o marca) es un objeto: これはどこのコンピューターですか。"
+        }
+    ],
+    "sentences": [
+        {
+            "id": "l2_s1",
+            "es": "¿Qué es esto?",
+            "jp_blocks": [
+                "これ",
+                "は",
+                "なん",
+                "です",
+                "か"
+            ],
+            "distractors": [
+                "この",
+                "ここ",
+                "の"
+            ],
+            "romaji": "kore wa nan desu ka",
+            "focus": "demostrativo_sustantivo"
+        },
+        {
+            "id": "l2_s2",
+            "es": "Esta mochila es mía.",
+            "jp_blocks": [
+                "この",
+                "かばん",
+                "は",
+                "わたし",
+                "の",
+                "です"
+            ],
+            "distractors": [
+                "これ",
+                "ここ",
+                "を"
+            ],
+            "romaji": "kono kaban wa watashi no desu",
+            "focus": "demostrativo_adjetivo"
+        },
+        {
+            "id": "l2_s3",
+            "es": "Esto es un libro de computadoras.",
+            "jp_blocks": [
+                "これ",
+                "は",
+                "コンピューター",
+                "の",
+                "ほん",
+                "です"
+            ],
+            "distractors": [
+                "この",
+                "か",
+                "も"
+            ],
+            "romaji": "kore wa konpyuutaa no hon desu",
+            "focus": "particula_no_tema"
+        },
+        {
+            "id": "l2_s4",
+            "es": "El baño está allá.",
+            "jp_blocks": [
+                "トイレ",
+                "は",
+                "あそこ",
+                "です"
+            ],
+            "distractors": [
+                "あれ",
+                "あの",
+                "どこ"
+            ],
+            "romaji": "toire wa asoko desu",
+            "focus": "demostrativo_lugar"
+        },
+        {
+            "id": "l2_s5",
+            "es": "¿Por dónde está el elevador? (cortés)",
+            "jp_blocks": [
+                "エレベーター",
+                "は",
+                "どちら",
+                "です",
+                "か"
+            ],
+            "distractors": [
+                "どれ",
+                "どの",
+                "あそこ"
+            ],
+            "romaji": "erebeetaa wa dochira desu ka",
+            "focus": "orientacion_cortes"
+        },
+        {
+            "id": "l2_s6",
+            "es": "¿De dónde es esta computadora?",
+            "jp_blocks": [
+                "これ",
+                "は",
+                "どこ",
+                "の",
+                "コンピューター",
+                "です",
+                "か"
+            ],
+            "distractors": [
+                "この",
+                "だれ",
+                "なん"
+            ],
+            "romaji": "kore wa doko no konpyuutaa desu ka",
+            "focus": "doko_no"
+        }
+    ],
+    "fillBlanks": [
+        {
+            "id": "l2_f1",
+            "prompt_jp": "___ かさはあなたのですか。",
+            "prompt_es": "¿Este paraguas es suyo?",
+            "answer": "この",
+            "options": [
+                "この",
+                "これ",
+                "ここ",
+                "こちら"
+            ],
+            "explanation": "Como va antes del sustantivo かさ (paraguas), debe usarse この."
+        },
+        {
+            "id": "l2_f2",
+            "prompt_jp": "___ はじしょですか。",
+            "prompt_es": "¿Eso es un diccionario?",
+            "answer": "それ",
+            "options": [
+                "それ",
+                "その",
+                "そこ",
+                "そちら"
+            ],
+            "explanation": "Funciona como sustantivo sujeto antes de は, por eso se usa それ."
+        },
+        {
+            "id": "l2_f3",
+            "prompt_jp": "トイレは ___ ですか。",
+            "prompt_es": "¿Dónde está el baño?",
+            "answer": "どこ",
+            "options": [
+                "どこ",
+                "どれ",
+                "どの",
+                "だれ"
+            ],
+            "explanation": "どこ pregunta por un lugar."
+        },
+        {
+            "id": "l2_f4",
+            "prompt_jp": "おくには ___ ですか。",
+            "prompt_es": "¿De qué país es usted? (cortés)",
+            "answer": "どちら",
+            "options": [
+                "どちら",
+                "どれ",
+                "なに",
+                "だれ"
+            ],
+            "explanation": "どちら se usa de forma cortés para preguntar por país, empresa o escuela."
+        },
+        {
+            "id": "l2_f5",
+            "prompt_jp": "これは ___ のコンピューターですか。にほんのです。",
+            "prompt_es": "¿De dónde es esta computadora? Es de Japón.",
+            "answer": "どこ",
+            "options": [
+                "どこ",
+                "だれ",
+                "いつ",
+                "いくら"
+            ],
+            "explanation": "どこの + sustantivo pregunta por el país o marca de origen."
+        }
+    ]
+}

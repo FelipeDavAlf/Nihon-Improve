@@ -1,0 +1,513 @@
+{
+    "id": 4,
+    "title": "Lección 4: Horas, Rutinas y Verbos",
+    "description": "Verbos básicos (ます/ません/ました/ませんでした), horas, días de la semana y から～まで",
+    "vocabulary": [
+        {
+            "id": "l4_v1",
+            "jp": "おきます",
+            "kanji": "起きます",
+            "romaji": "okimasu",
+            "es": "despertar / levantarse",
+            "category": "verbo"
+        },
+        {
+            "id": "l4_v2",
+            "jp": "ねます",
+            "kanji": "寝ます",
+            "romaji": "nemasu",
+            "es": "dormir / acostarse",
+            "category": "verbo"
+        },
+        {
+            "id": "l4_v3",
+            "jp": "はたらきます",
+            "kanji": "働きます",
+            "romaji": "hatarakimasu",
+            "es": "trabajar",
+            "category": "verbo"
+        },
+        {
+            "id": "l4_v4",
+            "jp": "やすみます",
+            "kanji": "休みます",
+            "romaji": "yasumimasu",
+            "es": "descansar",
+            "category": "verbo"
+        },
+        {
+            "id": "l4_v5",
+            "jp": "べんきょうします",
+            "kanji": "勉強します",
+            "romaji": "benkyoushimasu",
+            "es": "estudiar",
+            "category": "verbo"
+        },
+        {
+            "id": "l4_v6",
+            "jp": "おわります",
+            "kanji": "終わります",
+            "romaji": "owarimasu",
+            "es": "terminar",
+            "category": "verbo"
+        },
+        {
+            "id": "l4_v7",
+            "jp": "デパート",
+            "kanji": "",
+            "romaji": "depaato",
+            "es": "tienda departamental",
+            "category": "lugar"
+        },
+        {
+            "id": "l4_v8",
+            "jp": "ぎんこう",
+            "kanji": "銀行",
+            "romaji": "ginkou",
+            "es": "banco",
+            "category": "lugar"
+        },
+        {
+            "id": "l4_v9",
+            "jp": "ゆうびんきょく",
+            "kanji": "郵便局",
+            "romaji": "yuubinkyoku",
+            "es": "oficina de correos",
+            "category": "lugar"
+        },
+        {
+            "id": "l4_v10",
+            "jp": "としょかん",
+            "kanji": "図書館",
+            "romaji": "toshokan",
+            "es": "biblioteca",
+            "category": "lugar"
+        },
+        {
+            "id": "l4_v11",
+            "jp": "びじゅつかん",
+            "kanji": "美術館",
+            "romaji": "bijutsukan",
+            "es": "museo de arte",
+            "category": "lugar"
+        },
+        {
+            "id": "l4_v12",
+            "jp": "いま",
+            "kanji": "今",
+            "romaji": "ima",
+            "es": "ahora",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v13",
+            "jp": "なんじ",
+            "kanji": "何時",
+            "romaji": "nanji",
+            "es": "qué hora",
+            "category": "interrogativo"
+        },
+        {
+            "id": "l4_v14",
+            "jp": "はん",
+            "kanji": "半",
+            "romaji": "han",
+            "es": "y media",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v15",
+            "jp": "ごぜん",
+            "kanji": "午前",
+            "romaji": "gozen",
+            "es": "de la mañana (AM)",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v16",
+            "jp": "ごご",
+            "kanji": "午後",
+            "romaji": "gogo",
+            "es": "de la tarde (PM)",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v17",
+            "jp": "あさ",
+            "kanji": "朝",
+            "romaji": "asa",
+            "es": "mañana",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v18",
+            "jp": "ひる",
+            "kanji": "昼",
+            "romaji": "hiru",
+            "es": "mediodía / tarde",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v19",
+            "jp": "ばん",
+            "kanji": "晩",
+            "romaji": "ban",
+            "es": "noche",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v20",
+            "jp": "おととい",
+            "kanji": "",
+            "romaji": "ototoi",
+            "es": "antier",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v21",
+            "jp": "きのう",
+            "kanji": "昨日",
+            "romaji": "kinou",
+            "es": "ayer",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v22",
+            "jp": "きょう",
+            "kanji": "今日",
+            "romaji": "kyou",
+            "es": "hoy",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v23",
+            "jp": "あした",
+            "kanji": "明日",
+            "romaji": "ashita",
+            "es": "mañana (día siguiente)",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v24",
+            "jp": "あさって",
+            "kanji": "",
+            "romaji": "asatte",
+            "es": "pasado mañana",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v25",
+            "jp": "けさ",
+            "kanji": "今朝",
+            "romaji": "kesa",
+            "es": "esta mañana",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v26",
+            "jp": "こんばん",
+            "kanji": "今晩",
+            "romaji": "konban",
+            "es": "esta noche",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v27",
+            "jp": "やすみ",
+            "kanji": "休み",
+            "romaji": "yasumi",
+            "es": "descanso / día libre",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l4_v28",
+            "jp": "ひるやすみ",
+            "kanji": "昼休み",
+            "romaji": "hiruyasumi",
+            "es": "descanso de mediodía",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l4_v29",
+            "jp": "まいあさ",
+            "kanji": "毎朝",
+            "romaji": "maiasa",
+            "es": "todas las mañanas",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v30",
+            "jp": "まいばん",
+            "kanji": "毎晩",
+            "romaji": "maiban",
+            "es": "todas las noches",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v31",
+            "jp": "まいにち",
+            "kanji": "毎日",
+            "romaji": "mainichi",
+            "es": "todos los días",
+            "category": "tiempo"
+        },
+        {
+            "id": "l4_v32",
+            "jp": "げつようび",
+            "kanji": "月曜日",
+            "romaji": "getsuyoubi",
+            "es": "lunes",
+            "category": "día"
+        },
+        {
+            "id": "l4_v33",
+            "jp": "かようび",
+            "kanji": "火曜日",
+            "romaji": "kayoubi",
+            "es": "martes",
+            "category": "día"
+        },
+        {
+            "id": "l4_v34",
+            "jp": "すいようび",
+            "kanji": "水曜日",
+            "romaji": "suiyoubi",
+            "es": "miércoles",
+            "category": "día"
+        },
+        {
+            "id": "l4_v35",
+            "jp": "もくようび",
+            "kanji": "木曜日",
+            "romaji": "mokuyoubi",
+            "es": "jueves",
+            "category": "día"
+        },
+        {
+            "id": "l4_v36",
+            "jp": "きんようび",
+            "kanji": "金曜日",
+            "romaji": "kinyoubi",
+            "es": "viernes",
+            "category": "día"
+        },
+        {
+            "id": "l4_v37",
+            "jp": "どようび",
+            "kanji": "土曜日",
+            "romaji": "doyoubi",
+            "es": "sábado",
+            "category": "día"
+        },
+        {
+            "id": "l4_v38",
+            "jp": "にちようび",
+            "kanji": "日曜日",
+            "romaji": "nichiyoubi",
+            "es": "domingo",
+            "category": "día"
+        },
+        {
+            "id": "l4_v39",
+            "jp": "なんようび",
+            "kanji": "何曜日",
+            "romaji": "nanyoubi",
+            "es": "qué día de la semana",
+            "category": "interrogativo"
+        },
+        {
+            "id": "l4_v40",
+            "jp": "ばんごう",
+            "kanji": "番号",
+            "romaji": "bangou",
+            "es": "número",
+            "category": "sustantivo"
+        },
+        {
+            "id": "l4_v41",
+            "jp": "から",
+            "kanji": "",
+            "romaji": "kara",
+            "es": "desde",
+            "category": "partícula"
+        },
+        {
+            "id": "l4_v42",
+            "jp": "まで",
+            "kanji": "",
+            "romaji": "made",
+            "es": "hasta",
+            "category": "partícula"
+        },
+        {
+            "id": "l4_v43",
+            "jp": "たいへんですね",
+            "kanji": "大変ですね",
+            "romaji": "taihen desu ne",
+            "es": "qué difícil / qué pesado",
+            "category": "expresión"
+        }
+    ],
+    "grammarNotes": [
+        {
+            "pattern": "Vます / Vません / Vました / Vませんでした",
+            "summary": "Presente/futuro afirmativo (ます), negativo (ません), pasado afirmativo (ました) y pasado negativo (ませんでした)."
+        },
+        {
+            "pattern": "S (tiempo) に Verbo",
+            "summary": "Se usa に cuando el tiempo contiene cifras exactas (6じに). No se usa con きのう, きょう, あした o まいにち."
+        },
+        {
+            "pattern": "S1 から S2 まで",
+            "summary": "Indica inicio (から = desde) y fin (まで = hasta) de tiempo o lugar. Pueden usarse juntos o por separado."
+        },
+        {
+            "pattern": "S1 と S2 / Oración ね",
+            "summary": "と une dos sustantivos ('y'). ね al final busca confirmación o empatía del oyente ('¿verdad?')."
+        }
+    ],
+    "sentences": [
+        {
+            "id": "l4_s1",
+            "es": "Todas las mañanas me despierto a las 6.",
+            "jp_blocks": [
+                "まいあさ",
+                "6じ",
+                "に",
+                "おきます"
+            ],
+            "distractors": [
+                "を",
+                "から",
+                "おきました"
+            ],
+            "romaji": "maiasa rokuji ni okimasu",
+            "focus": "particula_ni_tiempo"
+        },
+        {
+            "id": "l4_s2",
+            "es": "Esta mañana me desperté a las 6 y media.",
+            "jp_blocks": [
+                "けさ",
+                "6じはん",
+                "に",
+                "おきました"
+            ],
+            "distractors": [
+                "おきます",
+                "は",
+                "まで"
+            ],
+            "romaji": "kesa rokuji han ni okimashita",
+            "focus": "pasado_afirmativo"
+        },
+        {
+            "id": "l4_s3",
+            "es": "Ayer no estudié.",
+            "jp_blocks": [
+                "きのう",
+                "べんきょうしませんでした"
+            ],
+            "distractors": [
+                "に",
+                "べんきょうしません",
+                "べんきょうしました"
+            ],
+            "romaji": "kinou benkyoushimasen deshita",
+            "focus": "pasado_negativo"
+        },
+        {
+            "id": "l4_s4",
+            "es": "Trabajo de 9 a 5.",
+            "jp_blocks": [
+                "9じ",
+                "から",
+                "5じ",
+                "まで",
+                "はたらきます"
+            ],
+            "distractors": [
+                "に",
+                "と",
+                "はたらきました"
+            ],
+            "romaji": "kuji kara goji made hatarakimasu",
+            "focus": "kara_made"
+        },
+        {
+            "id": "l4_s5",
+            "es": "El descanso del banco es sábado y domingo.",
+            "jp_blocks": [
+                "ぎんこう",
+                "の",
+                "やすみ",
+                "は",
+                "どようび",
+                "と",
+                "にちようび",
+                "です"
+            ],
+            "distractors": [
+                "に",
+                "から",
+                "も"
+            ],
+            "romaji": "ginkou no yasumi wa doyoubi to nichiyoubi desu",
+            "focus": "particula_to"
+        }
+    ],
+    "fillBlanks": [
+        {
+            "id": "l4_f1",
+            "prompt_jp": "まいあさ 6じ ___ おきます。",
+            "prompt_es": "Todas las mañanas me despierto a las 6.",
+            "answer": "に",
+            "options": [
+                "に",
+                "を",
+                "は",
+                "と"
+            ],
+            "explanation": "Se usa に para indicar una hora exacta."
+        },
+        {
+            "id": "l4_f2",
+            "prompt_jp": "きのう べんきょうしましたか。いいえ、___。",
+            "prompt_es": "¿Ayer estudiaste? No, no estudié.",
+            "answer": "べんきょうしませんでした",
+            "options": [
+                "べんきょうしませんでした",
+                "べんきょうしません",
+                "べんきょうしました",
+                "べんきょうします"
+            ],
+            "explanation": "Al responder sobre ayer (pasado) en negativo, se usa Vませんでした."
+        },
+        {
+            "id": "l4_f3",
+            "prompt_jp": "ぎんこうは 9じ ___ 5じ ___ です。",
+            "prompt_es": "El banco abre desde las 9 hasta las 5.",
+            "answer": "から / まで",
+            "options": [
+                "から / まで",
+                "に / と",
+                "は / の",
+                "まで / から"
+            ],
+            "explanation": "から indica inicio ('desde') y まで indica fin ('hasta')."
+        },
+        {
+            "id": "l4_f4",
+            "prompt_jp": "メキシコ ___ いま なんじですか。",
+            "prompt_es": "¿Qué hora es ahora en México?",
+            "answer": "は",
+            "options": [
+                "は",
+                "を",
+                "と",
+                "から"
+            ],
+            "explanation": "Se agrega は al lugar para preguntar por la hora de otro sitio."
+        }
+    ]
+}

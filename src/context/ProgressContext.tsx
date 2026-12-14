@@ -13,6 +13,7 @@ const DEFAULT_SETTINGS: UserSettings = {
   theme: 'dark',
   readingMode: 'kana_only',
   showRomajiByDefault: false,
+  hapticsEnabled: true,
 };
 
 const DEFAULT_PROGRESS: UserProgress = {
@@ -59,6 +60,10 @@ function loadStoredProgress(): UserProgress {
             ? parsed.settings.readingMode
             : 'kana_only',
         showRomajiByDefault: Boolean(parsed.settings?.showRomajiByDefault),
+        hapticsEnabled:
+          typeof parsed.settings?.hapticsEnabled === 'boolean'
+            ? parsed.settings.hapticsEnabled
+            : true,
       },
     };
   } catch {
@@ -213,6 +218,10 @@ export const ProgressProvider: React.FC<{ children: React.ReactNode }> = ({
                 ? parsed.settings.readingMode
                 : 'kana_only',
             showRomajiByDefault: Boolean(parsed.settings?.showRomajiByDefault),
+            hapticsEnabled:
+              typeof parsed.settings?.hapticsEnabled === 'boolean'
+                ? parsed.settings.hapticsEnabled
+                : true,
           },
         };
 

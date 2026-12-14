@@ -23,6 +23,12 @@ import type {
   WordBankExerciseItem,
 } from '../types/exercise';
 import { JapaneseText } from './JapaneseText';
+import {
+  triggerCelebrationHaptic,
+  triggerErrorHaptic,
+  triggerLightTapHaptic,
+  triggerSuccessHaptic,
+} from '../utils/haptics';
 
 interface PracticeSessionProps {
   title: string;
@@ -51,7 +57,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   onClose,
 }) => {
   const { progress, recordAnswer, completeSession } = useProgress();
-  const { readingMode, showRomajiByDefault } = progress.settings;
+  const { readingMode, showRomajiByDefault, hapticsEnabled } = progress.settings;
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [showHint, setShowHint] = useState(showRomajiByDefault);
@@ -129,6 +135,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
     exercise: MatchPairsExerciseItem
   ) => {
     if (jpId === esId) {
+      triggerSuccessHaptic(hapticsEnabled);
       const nextMatched = [...matchedIds, jpId];
       setMatchedIds(nextMatched);
       setSelectedJpId(null);
@@ -152,6 +159,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
         });
       }
     } else {
+      triggerErrorHaptic(hapticsEnabled);
       setMatchHadMistake(true);
       setWrongFlashPair({ jpId, esId });
 
@@ -176,6 +184,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
 
   const handleSelectJpPair = (itemId: string, exercise: MatchPairsExerciseItem) => {
     if (matchedIds.includes(itemId) || feedback) return;
+    triggerLightTapHaptic(hapticsEnabled);
     setSelectedJpId(itemId);
     if (selectedEsId) {
       evaluateMatchSelection(itemId, selectedEsId, exercise);
@@ -184,6 +193,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
 
   const handleSelectEsPair = (itemId: string, exercise: MatchPairsExerciseItem) => {
     if (matchedIds.includes(itemId) || feedback) return;
+    triggerLightTapHaptic(hapticsEnabled);
     setSelectedEsId(itemId);
     if (selectedJpId) {
       evaluateMatchSelection(selectedJpId, itemId, exercise);
@@ -207,8 +217,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       );
 
       if (isCorrect) {
+        triggerSuccessHaptic(hapticsEnabled);
         setCorrectCount((c) => c + 1);
       } else {
+        triggerErrorHaptic(hapticsEnabled);
         addMistakeIfUnique({
           itemId: currentExercise.itemId,
           label: currentExercise.sourceVocab.jp,
@@ -238,8 +250,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       );
 
       if (isCorrect) {
+        triggerSuccessHaptic(hapticsEnabled);
         setCorrectCount((c) => c + 1);
       } else {
+        triggerErrorHaptic(hapticsEnabled);
         addMistakeIfUnique({
           itemId: currentExercise.itemId,
           label: currentExercise.promptEs,
@@ -269,8 +283,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       );
 
       if (isCorrect) {
+        triggerSuccessHaptic(hapticsEnabled);
         setCorrectCount((c) => c + 1);
       } else {
+        triggerErrorHaptic(hapticsEnabled);
         addMistakeIfUnique({
           itemId: currentExercise.itemId,
           label: currentExercise.promptJp.replace('___', `(${currentExercise.answer})`),
@@ -294,6 +310,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
       const accuracyPercent = Math.round((correctCount / totalQuestions) * 100);
       const xpEarned = correctCount * 10 + 15;
       completeSession(xpEarned);
+      triggerCelebrationHaptic(hapticsEnabled);
       setSessionResult({
         xpEarned,
         totalQuestions,
@@ -459,7 +476,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                 key={opt.id}
                 type="button"
                 disabled={Boolean(feedback)}
-                onClick={() => setSelectedOption(opt.id)}
+                onClick={() => {
+                  triggerLightTapHaptic(hapticsEnabled);
+                  setSelectedOption(opt.id);
+                }}
                 className={`flex min-h-[60px] items-center justify-center rounded-2xl border-2 px-4 py-3 text-center font-semibold transition active:scale-[0.98] ${cardClasses}`}
               >
                 {ex.kind === 'multiple_choice_es_jp' ? (
@@ -600,9 +620,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                   key={tok.id}
                   type="button"
                   disabled={Boolean(feedback)}
-                  onClick={() =>
-                    setSelectedTokens((prev) => prev.filter((item) => item.id !== tok.id))
-                  }
+                  onClick={() => {
+                    triggerLightTapHaptic(hapticsEnabled);
+                    setSelectedTokens((prev) => prev.filter((item) => item.id !== tok.id));
+                  }}
                   className="font-jp rounded-xl border-2 border-sky-500/60 bg-sky-500/15 px-3.5 py-2 text-base font-bold text-sky-700 shadow-sm transition active:scale-95 dark:text-sky-200"
                 >
                   {tok.text}
@@ -634,7 +655,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                 key={tok.id}
                 type="button"
                 disabled={isUsed || Boolean(feedback)}
-                onClick={() => setSelectedTokens((prev) => [...prev, tok])}
+                onClick={() => {
+                  triggerLightTapHaptic(hapticsEnabled);
+                  setSelectedTokens((prev) => [...prev, tok]);
+                }}
                 className={`font-jp rounded-xl border-2 px-4 py-2.5 text-base font-bold transition active:scale-95 ${
                   isUsed
                     ? 'border-slate-200 bg-slate-200/50 text-transparent dark:border-slate-800 dark:bg-slate-800/40'
@@ -698,7 +722,10 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                 key={opt}
                 type="button"
                 disabled={Boolean(feedback)}
-                onClick={() => setSelectedOption(opt)}
+                onClick={() => {
+                  triggerLightTapHaptic(hapticsEnabled);
+                  setSelectedOption(opt);
+                }}
                 className={`font-jp flex min-h-[60px] items-center justify-center rounded-2xl border-2 px-4 py-3 text-xl font-bold transition active:scale-95 ${btnClass}`}
               >
                 {opt}

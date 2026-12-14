@@ -86,6 +86,7 @@ export interface UserSettings {
   theme: ThemeMode;
   readingMode: ReadingMode;
   showRomajiByDefault: boolean;
+  hapticsEnabled: boolean;
 }
 
 export type TrackableItemType = 'vocab' | 'sentence' | 'fillBlank';

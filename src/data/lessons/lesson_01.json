@@ -1,10 +1,74 @@
 {
   "id": 1,
   "title": "Lección 1: Presentaciones",
-  "description": "Saludos, pronombres y estructura S1はS2です",
+  "description": "Saludos, números (1-10), profesiones, países y estructura S1はS2です",
   "vocabulary": [
     {
       "id": "l1_v1",
+      "jp": "おはようございます",
+      "kanji": "",
+      "romaji": "ohayou gozaimasu",
+      "es": "buenos días",
+      "category": "saludo"
+    },
+    {
+      "id": "l1_v2",
+      "jp": "こんにちは",
+      "kanji": "",
+      "romaji": "konnichiwa",
+      "es": "buenas tardes / hola",
+      "category": "saludo"
+    },
+    {
+      "id": "l1_v3",
+      "jp": "こんばんは",
+      "kanji": "",
+      "romaji": "konbanwa",
+      "es": "buenas noches",
+      "category": "saludo"
+    },
+    {
+      "id": "l1_v4",
+      "jp": "おやすみなさい",
+      "kanji": "",
+      "romaji": "oyasuminasai",
+      "es": "buenas noches (al dormir)",
+      "category": "saludo"
+    },
+    {
+      "id": "l1_v5",
+      "jp": "さようなら",
+      "kanji": "",
+      "romaji": "sayounara",
+      "es": "adiós",
+      "category": "saludo"
+    },
+    {
+      "id": "l1_v6",
+      "jp": "ありがとうございます",
+      "kanji": "",
+      "romaji": "arigatou gozaimasu",
+      "es": "gracias (formal)",
+      "category": "expresión"
+    },
+    {
+      "id": "l1_v7",
+      "jp": "すみません",
+      "kanji": "",
+      "romaji": "sumimasen",
+      "es": "disculpe",
+      "category": "expresión"
+    },
+    {
+      "id": "l1_v8",
+      "jp": "おねがいします",
+      "kanji": "お願いします",
+      "romaji": "onegaishimasu",
+      "es": "por favor",
+      "category": "expresión"
+    },
+    {
+      "id": "l1_v9",
       "jp": "わたし",
       "kanji": "私",
       "romaji": "watashi",
@@ -12,14 +76,23 @@
       "category": "pronombre"
     },
     {
-      "id": "l1_v2",
-      "jp": "あなた",
-      "romaji": "anata",
-      "es": "tú / usted",
+      "id": "l1_v10",
+      "jp": "わたしたち",
+      "kanji": "私たち",
+      "romaji": "watashitachi",
+      "es": "nosotros",
       "category": "pronombre"
     },
     {
-      "id": "l1_v3",
+      "id": "l1_v11",
+      "jp": "あなた",
+      "kanji": "",
+      "romaji": "anata",
+      "es": "usted / tú",
+      "category": "pronombre"
+    },
+    {
+      "id": "l1_v12",
       "jp": "あのひと",
       "kanji": "あの人",
       "romaji": "ano hito",
@@ -27,63 +100,95 @@
       "category": "pronombre"
     },
     {
-      "id": "l1_v4",
+      "id": "l1_v13",
+      "jp": "あのかた",
+      "kanji": "あの方",
+      "romaji": "ano kata",
+      "es": "aquella persona (formal)",
+      "category": "pronombre"
+    },
+    {
+      "id": "l1_v14",
+      "jp": "みなさん",
+      "kanji": "皆さん",
+      "romaji": "minasan",
+      "es": "todos ustedes / señoras y señores",
+      "category": "pronombre"
+    },
+    {
+      "id": "l1_v15",
       "jp": "せんせい",
       "kanji": "先生",
       "romaji": "sensei",
-      "es": "profesor / maestro",
-      "category": "ocupación"
+      "es": "maestro / profesor",
+      "category": "profesión"
     },
     {
-      "id": "l1_v5",
+      "id": "l1_v16",
       "jp": "きょうし",
       "kanji": "教師",
       "romaji": "kyoushi",
-      "es": "docente (propia profesión)",
-      "category": "ocupación"
+      "es": "maestro (para uno mismo)",
+      "category": "profesión"
     },
     {
-      "id": "l1_v6",
+      "id": "l1_v17",
       "jp": "がくせい",
       "kanji": "学生",
       "romaji": "gakusei",
       "es": "estudiante",
-      "category": "ocupación"
+      "category": "profesión"
     },
     {
-      "id": "l1_v7",
+      "id": "l1_v18",
       "jp": "かいしゃいん",
       "kanji": "会社員",
       "romaji": "kaishain",
       "es": "empleado de empresa",
-      "category": "ocupación"
+      "category": "profesión"
     },
     {
-      "id": "l1_v8",
+      "id": "l1_v19",
+      "jp": "しゃいん",
+      "kanji": "社員",
+      "romaji": "shain",
+      "es": "empleado (de X empresa)",
+      "category": "profesión"
+    },
+    {
+      "id": "l1_v20",
       "jp": "ぎんこういん",
       "kanji": "銀行員",
       "romaji": "ginkouin",
-      "es": "empleado bancario",
-      "category": "ocupación"
+      "es": "empleado de banco",
+      "category": "profesión"
     },
     {
-      "id": "l1_v9",
+      "id": "l1_v21",
       "jp": "いしゃ",
       "kanji": "医者",
       "romaji": "isha",
-      "es": "médico",
-      "category": "ocupación"
+      "es": "doctor / médico",
+      "category": "profesión"
     },
     {
-      "id": "l1_v10",
+      "id": "l1_v22",
       "jp": "けんきゅうしゃ",
       "kanji": "研究者",
       "romaji": "kenkyuusha",
       "es": "investigador",
-      "category": "ocupación"
+      "category": "profesión"
     },
     {
-      "id": "l1_v11",
+      "id": "l1_v23",
+      "jp": "エンジニア",
+      "kanji": "",
+      "romaji": "enjinia",
+      "es": "ingeniero",
+      "category": "profesión"
+    },
+    {
+      "id": "l1_v24",
       "jp": "だいがく",
       "kanji": "大学",
       "romaji": "daigaku",
@@ -91,7 +196,7 @@
       "category": "lugar"
     },
     {
-      "id": "l1_v12",
+      "id": "l1_v25",
       "jp": "びょういん",
       "kanji": "病院",
       "romaji": "byouin",
@@ -99,14 +204,31 @@
       "category": "lugar"
     },
     {
-      "id": "l1_v13",
+      "id": "l1_v26",
+      "jp": "でんき",
+      "kanji": "電気",
+      "romaji": "denki",
+      "es": "electricidad / luz",
+      "category": "sustantivo"
+    },
+    {
+      "id": "l1_v27",
       "jp": "だれ",
+      "kanji": "誰",
       "romaji": "dare",
       "es": "quién",
       "category": "interrogativo"
     },
     {
-      "id": "l1_v14",
+      "id": "l1_v28",
+      "jp": "どなた",
+      "kanji": "",
+      "romaji": "donata",
+      "es": "quién (formal)",
+      "category": "interrogativo"
+    },
+    {
+      "id": "l1_v29",
       "jp": "なんさい",
       "kanji": "何歳",
       "romaji": "nansai",
@@ -114,140 +236,305 @@
       "category": "interrogativo"
     },
     {
-      "id": "l1_v15",
+      "id": "l1_v30",
+      "jp": "おいくつ",
+      "kanji": "",
+      "romaji": "oikutsu",
+      "es": "cuántos años (formal)",
+      "category": "interrogativo"
+    },
+    {
+      "id": "l1_v31",
       "jp": "はい",
+      "kanji": "",
       "romaji": "hai",
       "es": "sí",
       "category": "expresión"
     },
     {
-      "id": "l1_v16",
+      "id": "l1_v32",
       "jp": "いいえ",
+      "kanji": "",
       "romaji": "iie",
       "es": "no",
       "category": "expresión"
+    },
+    {
+      "id": "l1_v33",
+      "jp": "はじめまして",
+      "kanji": "初めまして",
+      "romaji": "hajimemashite",
+      "es": "mucho gusto (primera vez)",
+      "category": "expresión"
+    },
+    {
+      "id": "l1_v34",
+      "jp": "どうぞよろしくおねがいします",
+      "kanji": "",
+      "romaji": "douzo yoroshiku onegaishimasu",
+      "es": "mucho gusto (formal)",
+      "category": "expresión"
+    },
+    {
+      "id": "l1_v35",
+      "jp": "にほん",
+      "kanji": "日本",
+      "romaji": "nihon",
+      "es": "Japón",
+      "category": "país"
+    },
+    {
+      "id": "l1_v36",
+      "jp": "アメリカ",
+      "kanji": "",
+      "romaji": "amerika",
+      "es": "Estados Unidos",
+      "category": "país"
+    },
+    {
+      "id": "l1_v37",
+      "jp": "イギリス",
+      "kanji": "",
+      "romaji": "igirisu",
+      "es": "Reino Unido",
+      "category": "país"
+    },
+    {
+      "id": "l1_v38",
+      "jp": "かんこく",
+      "kanji": "韓国",
+      "romaji": "kankoku",
+      "es": "Corea del Sur",
+      "category": "país"
+    },
+    {
+      "id": "l1_v39",
+      "jp": "ちゅうごく",
+      "kanji": "中国",
+      "romaji": "chuugoku",
+      "es": "China",
+      "category": "país"
+    },
+    {
+      "id": "l1_v40",
+      "jp": "ドイツ",
+      "kanji": "",
+      "romaji": "doitsu",
+      "es": "Alemania",
+      "category": "país"
+    },
+    {
+      "id": "l1_v41",
+      "jp": "フランス",
+      "kanji": "",
+      "romaji": "furansu",
+      "es": "Francia",
+      "category": "país"
+    },
+    {
+      "id": "l1_v42",
+      "jp": "ブラジル",
+      "kanji": "",
+      "romaji": "burajiru",
+      "es": "Brasil",
+      "category": "país"
     }
   ],
   "grammarNotes": [
     {
       "pattern": "S1 は S2 です",
-      "summary": "Indica que S1 es el tema principal y S2 lo describe o identifica. La partícula は se pronuncia 'wa' y です funciona como cópula formal ('ser')."
+      "summary": "は (pronunciado 'wa') marca el tema principal de la oración. です funciona como predicado afirmativo y cortés."
     },
     {
       "pattern": "S1 は S2 じゃありません",
-      "summary": "Forma negativa formal de です ('no es'). En contextos muy formales o escritos se usa ではありません."
+      "summary": "Forma negativa de です. En contextos muy formales o escritos se usa ではありません."
     },
     {
       "pattern": "Oración + か",
-      "summary": "Agregar la partícula か al final convierte cualquier afirmación en pregunta sin cambiar el orden de las palabras."
+      "summary": "Agrega か al final para convertir cualquier oración en pregunta sin cambiar el orden de las palabras."
     },
     {
-      "pattern": "S1 も S2 です",
-      "summary": "La partícula も ('también') reemplaza a は cuando el predicado S2 ya se aplicó a otro sujeto anterior."
+      "pattern": "S も (también)",
+      "summary": "Reemplaza a は cuando aplica la misma afirmación que el tema anterior."
     },
     {
       "pattern": "S1 の S2",
-      "summary": "La partícula の conecta dos sustantivos indicando pertenencia o afiliación (ej. IMC の しゃいん: empleado de IMC)."
+      "summary": "Conecta dos sustantivos indicando pertenencia o afiliación (ej. IMCのかいしゃいん)."
     }
   ],
   "sentences": [
     {
       "id": "l1_s1",
-      "es": "Yo soy estudiante.",
-      "jp_blocks": ["わたし", "は", "がくせい", "です"],
-      "distractors": ["の", "も", "か"],
-      "romaji": "watashi wa gakusei desu",
+      "es": "Yo soy ingeniero.",
+      "jp_blocks": [
+        "わたし",
+        "は",
+        "エンジニア",
+        "です"
+      ],
+      "distractors": [
+        "の",
+        "も",
+        "か"
+      ],
+      "romaji": "watashi wa enjinia desu",
       "focus": "particula_wa"
     },
     {
       "id": "l1_s2",
-      "es": "El Sr. Miller es empleado de empresa.",
-      "jp_blocks": ["ミラーさん", "は", "かいしゃいん", "です"],
-      "distractors": ["の", "いしゃ", "か"],
-      "romaji": "miraa-san wa kaishain desu",
-      "focus": "particula_wa"
+      "es": "Daniel no es estudiante.",
+      "jp_blocks": [
+        "ダニエルさん",
+        "は",
+        "がくせい",
+        "じゃありません"
+      ],
+      "distractors": [
+        "です",
+        "の",
+        "か"
+      ],
+      "romaji": "danieru-san wa gakusei ja arimasen",
+      "focus": "negativo"
     },
     {
       "id": "l1_s3",
-      "es": "El Sr. Santos no es estudiante.",
-      "jp_blocks": ["サントスさん", "は", "がくせい", "じゃありません"],
-      "distractors": ["です", "も", "か"],
-      "romaji": "santosu-san wa gakusei ja arimasen",
-      "focus": "forma_negativa"
+      "es": "¿El Sr. Daniel es estadounidense?",
+      "jp_blocks": [
+        "ダニエルさん",
+        "は",
+        "アメリカじん",
+        "です",
+        "か"
+      ],
+      "distractors": [
+        "も",
+        "の",
+        "だれ"
+      ],
+      "romaji": "danieru-san wa amerika-jin desu ka",
+      "focus": "interrogativa"
     },
     {
       "id": "l1_s4",
-      "es": "¿El Sr. Miller es empleado de empresa?",
-      "jp_blocks": ["ミラーさん", "は", "かいしゃいん", "です", "か"],
-      "distractors": ["の", "も", "だれ"],
-      "romaji": "miraa-san wa kaishain desu ka",
-      "focus": "particula_ka"
-    },
-    {
-      "id": "l1_s5",
-      "es": "El Sr. Gupta también es empleado de empresa.",
-      "jp_blocks": ["グプタさん", "も", "かいしゃいん", "です"],
-      "distractors": ["は", "の", "か"],
-      "romaji": "guputa-san mo kaishain desu",
+      "es": "María también es estadounidense.",
+      "jp_blocks": [
+        "マリアさん",
+        "も",
+        "アメリカじん",
+        "です"
+      ],
+      "distractors": [
+        "は",
+        "の",
+        "か"
+      ],
+      "romaji": "maria-san mo amerika-jin desu",
       "focus": "particula_mo"
     },
     {
-      "id": "l1_s6",
+      "id": "l1_s5",
       "es": "El Sr. Miller es empleado de IMC.",
-      "jp_blocks": ["ミラーさん", "は", "IMC", "の", "しゃいん", "です"],
-      "distractors": ["も", "か", "だれ"],
-      "romaji": "miraa-san wa IMC no shain desu",
+      "jp_blocks": [
+        "ミラーさん",
+        "は",
+        "IMC",
+        "の",
+        "かいしゃいん",
+        "です"
+      ],
+      "distractors": [
+        "も",
+        "か",
+        "じゃありません"
+      ],
+      "romaji": "miraa-san wa IMC no kaishain desu",
       "focus": "particula_no"
+    },
+    {
+      "id": "l1_s6",
+      "es": "¿Quién es aquella persona? (formal)",
+      "jp_blocks": [
+        "あのかた",
+        "は",
+        "どなた",
+        "です",
+        "か"
+      ],
+      "distractors": [
+        "だれ",
+        "の",
+        "も"
+      ],
+      "romaji": "ano kata wa donata desu ka",
+      "focus": "formalidad"
     }
   ],
   "fillBlanks": [
     {
       "id": "l1_f1",
-      "prompt_jp": "ミラーさん ___ かいしゃいんです。",
-      "prompt_es": "El Sr. Miller es empleado de empresa.",
+      "prompt_jp": "わたし ___ エンジニアです。",
+      "prompt_es": "Yo soy ingeniero.",
       "answer": "は",
-      "options": ["は", "の", "を", "へ"],
+      "options": [
+        "は",
+        "の",
+        "も",
+        "か"
+      ],
       "explanation": "Se usa は para marcar el tema principal de la oración."
     },
     {
       "id": "l1_f2",
-      "prompt_jp": "ミラーさんは IMC ___ しゃいんです。",
+      "prompt_jp": "ミラーさんは IMC ___ かいしゃいんです。",
       "prompt_es": "El Sr. Miller es empleado de IMC.",
       "answer": "の",
-      "options": ["は", "の", "も", "か"],
-      "explanation": "La partícula の conecta dos sustantivos para indicar pertenencia o afiliación."
+      "options": [
+        "の",
+        "は",
+        "も",
+        "か"
+      ],
+      "explanation": "La partícula の une dos sustantivos indicando pertenencia o afiliación."
     },
     {
       "id": "l1_f3",
-      "prompt_jp": "グプタさん ___ かいしゃいんです。",
-      "prompt_es": "El Sr. Gupta también es empleado de empresa.",
+      "prompt_jp": "ミラーさんはアメリカじんです。マリアさん ___ アメリカじんです。",
+      "prompt_es": "El Sr. Miller es estadounidense. María también es estadounidense.",
       "answer": "も",
-      "options": ["は", "の", "も", "か"],
-      "explanation": "Se usa も ('también') en lugar de は cuando se repite el mismo predicado."
+      "options": [
+        "も",
+        "は",
+        "の",
+        "か"
+      ],
+      "explanation": "も significa 'también' y sustituye a は."
     },
     {
       "id": "l1_f4",
-      "prompt_jp": "あなたは がくせいです ___。",
-      "prompt_es": "¿Eres estudiante?",
+      "prompt_jp": "あなたはがくせいです ___。",
+      "prompt_es": "¿Usted es estudiante?",
       "answer": "か",
-      "options": ["は", "の", "も", "か"],
-      "explanation": "La partícula か al final transforma la oración en una pregunta."
+      "options": [
+        "か",
+        "は",
+        "の",
+        "も"
+      ],
+      "explanation": "か al final convierte la oración en pregunta."
     },
     {
       "id": "l1_f5",
-      "prompt_jp": "わたしは いしゃ ___。",
-      "prompt_es": "Yo no soy médico.",
+      "prompt_jp": "ダニエルさんはいしゃ ___。",
+      "prompt_es": "Daniel no es doctor.",
       "answer": "じゃありません",
-      "options": ["です", "じゃありません", "ですか", "の"],
-      "explanation": "じゃありません es la forma negativa formal de です ('no soy')."
-    },
-    {
-      "id": "l1_f6",
-      "prompt_jp": "あのひとは ___ ですか。",
-      "prompt_es": "¿Quién es aquella persona?",
-      "answer": "だれ",
-      "options": ["だれ", "なんさい", "はい", "わたし"],
-      "explanation": "だれ significa 'quién' y se usa para preguntar por la identidad de una persona."
+      "options": [
+        "じゃありません",
+        "です",
+        "ですか",
+        "もです"
+      ],
+      "explanation": "じゃありません es la forma negativa cortés de です."
     }
   ]
 }
