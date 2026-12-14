@@ -290,6 +290,47 @@ export interface KanaQuizQuestion {
 }
 
 /**
+ * Generates a recognition quiz mixing characters from one or more selected Kana groups.
+ */
+export function generateMixedKanaQuiz(
+  selectedGroups: KanaGroup[],
+  allGroupsInScript: KanaGroup[],
+  maxQuestions = 15
+): KanaQuizQuestion[] {
+  const combinedChars = selectedGroups.flatMap((g) => g.chars);
+  const uniqueChars = combinedChars.filter(
+    (item, idx, arr) => arr.findIndex((c) => c.char === item.char) === idx
+  );
+
+  const selectedRomajiPool = Array.from(new Set(uniqueChars.map((c) => c.romaji)));
+  const allRomajiPool = Array.from(
+    new Set(allGroupsInScript.flatMap((g) => g.chars.map((c) => c.romaji)))
+  );
+
+  const targetChars = shuffleArray(uniqueChars).slice(0, maxQuestions);
+
+  return targetChars.map((target, idx) => {
+    const primaryDistractors = selectedRomajiPool.filter((r) => r !== target.romaji);
+    const fallbackDistractors = allRomajiPool.filter(
+      (r) => r !== target.romaji && !primaryDistractors.includes(r)
+    );
+
+    const distractors = [
+      ...shuffleArray(primaryDistractors).slice(0, 3),
+      ...shuffleArray(fallbackDistractors),
+    ]
+      .filter((value, index, self) => self.indexOf(value) === index)
+      .slice(0, 3);
+
+    return {
+      id: `mixed_q_${idx}_${target.char}`,
+      target,
+      options: shuffleArray([target.romaji, ...distractors]),
+    };
+  });
+}
+
+/**
  * Generates a quick recognition quiz for a single Kana group.
  */
 export function generateKanaGroupQuiz(
@@ -297,33 +338,5 @@ export function generateKanaGroupQuiz(
   allGroupsInScript: KanaGroup[],
   maxQuestions = 8
 ): KanaQuizQuestion[] {
-  const allRomaji = Array.from(
-    new Set(
-      allGroupsInScript.flatMap((g) => g.chars.map((c) => c.romaji))
-    )
-  );
-
-  const targetChars = shuffleArray(group.chars).slice(0, maxQuestions);
-
-  return targetChars.map((target, idx) => {
-    const groupDistractors = group.chars
-      .map((c) => c.romaji)
-      .filter((r) => r !== target.romaji);
-    const fallbackDistractors = allRomaji.filter(
-      (r) => r !== target.romaji && !groupDistractors.includes(r)
-    );
-
-    const distractors = shuffleArray([
-      ...shuffleArray(groupDistractors).slice(0, 3),
-      ...shuffleArray(fallbackDistractors),
-    ])
-      .filter((value, index, self) => self.indexOf(value) === index)
-      .slice(0, 3);
-
-    return {
-      id: `${group.id}_q_${idx}_${target.char}`,
-      target,
-      options: shuffleArray([target.romaji, ...distractors]),
-    };
-  });
+  return generateMixedKanaQuiz([group], allGroupsInScript, maxQuestions);
 }

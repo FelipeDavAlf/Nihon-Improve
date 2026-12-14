@@ -1,15 +1,25 @@
 import React, { useMemo, useState } from 'react';
-import { CheckCircle2, Play, Trophy, X, XCircle } from 'lucide-react';
+import {
+  Check,
+  CheckCircle2,
+  Play,
+  Shuffle,
+  Trophy,
+  X,
+  XCircle,
+} from 'lucide-react';
 import kanaRaw from '../data/kana.json';
 import kanjiRaw from '../data/kanji.json';
 import { useProgress } from '../context/ProgressContext';
 import {
   triggerCelebrationHaptic,
   triggerErrorHaptic,
+  triggerLightTapHaptic,
   triggerSuccessHaptic,
 } from '../utils/haptics';
 import {
   generateKanaGroupQuiz,
+  generateMixedKanaQuiz,
   type KanaQuizQuestion,
 } from '../engine/exerciseGenerator';
 import type {
@@ -37,6 +47,7 @@ export const WritingTab: React.FC = () => {
   const { hapticsEnabled } = progress.settings;
   const [subTab, setSubTab] = useState<WritingSubTab>('hiragana');
   const [categoryFilter, setCategoryFilter] = useState<KanaGroupCategory | 'all'>('all');
+  const [selectedGroupIds, setSelectedGroupIds] = useState<string[]>([]);
   const [selectedKanji, setSelectedKanji] = useState<KanjiItem | null>(null);
 
   // Mini-quiz modal state
@@ -54,10 +65,62 @@ export const WritingTab: React.FC = () => {
     return groups.filter((g) => g.category === categoryFilter);
   }, [subTab, categoryFilter]);
 
+  const selectedGroups = useMemo(() => {
+    if (subTab === 'kanji') return [];
+    return kanaDataset[subTab].filter((g) => selectedGroupIds.includes(g.id));
+  }, [subTab, selectedGroupIds]);
+
+  const selectedCharsCount = useMemo(
+    () => selectedGroups.reduce((acc, g) => acc + g.chars.length, 0),
+    [selectedGroups]
+  );
+
+  const toggleGroupSelection = (groupId: string) => {
+    triggerLightTapHaptic(hapticsEnabled);
+    setSelectedGroupIds((prev) =>
+      prev.includes(groupId)
+        ? prev.filter((id) => id !== groupId)
+        : [...prev, groupId]
+    );
+  };
+
+  const handleSelectAllVisible = () => {
+    triggerLightTapHaptic(hapticsEnabled);
+    const visibleIds = activeGroups.map((g) => g.id);
+    const allVisibleSelected = visibleIds.every((id) => selectedGroupIds.includes(id));
+
+    if (allVisibleSelected) {
+      setSelectedGroupIds((prev) => prev.filter((id) => !visibleIds.includes(id)));
+    } else {
+      setSelectedGroupIds((prev) => Array.from(new Set([...prev, ...visibleIds])));
+    }
+  };
+
   const startGroupQuiz = (group: KanaGroup) => {
     if (subTab === 'kanji') return;
     const questions = generateKanaGroupQuiz(group, kanaDataset[subTab], 8);
     setQuizTitle(`${subTab === 'hiragana' ? 'Hiragana' : 'Katakana'} · ${group.label}`);
+    setQuizQuestions(questions);
+    setQuizIndex(0);
+    setQuizSelected(null);
+    setQuizCorrectCount(0);
+    setQuizFinished(false);
+  };
+
+  const startMixedQuiz = () => {
+    if (subTab === 'kanji' || selectedGroups.length === 0) return;
+    const questionCount = Math.min(15, selectedCharsCount);
+    const questions = generateMixedKanaQuiz(
+      selectedGroups,
+      kanaDataset[subTab],
+      questionCount
+    );
+    const scriptName = subTab === 'hiragana' ? 'Hiragana' : 'Katakana';
+    setQuizTitle(
+      `${scriptName} · Mezcla (${selectedGroups.length} ${
+        selectedGroups.length === 1 ? 'fila' : 'filas'
+      })`
+    );
     setQuizQuestions(questions);
     setQuizIndex(0);
     setQuizSelected(null);
@@ -99,7 +162,7 @@ export const WritingTab: React.FC = () => {
       <div className="mb-4">
         <h1 className="text-xl font-extrabold text-slate-900 dark:text-white">Escritura</h1>
         <p className="text-xs text-slate-500 dark:text-slate-400">
-          Explora las tablas de Kana y Kanji o realiza mini-quizzes rápidos por grupo.
+          Marca varias filas para hacer un quiz mezclado o practica una fila individual.
         </p>
       </div>
 
@@ -117,7 +180,10 @@ export const WritingTab: React.FC = () => {
             <button
               key={tab.id}
               type="button"
-              onClick={() => setSubTab(tab.id)}
+              onClick={() => {
+                setSubTab(tab.id);
+                setSelectedGroupIds([]);
+              }}
               className={`rounded-xl py-2 text-xs font-bold transition ${
                 active
                   ? 'bg-white text-emerald-600 shadow-sm dark:bg-slate-800 dark:text-emerald-400'
@@ -133,7 +199,7 @@ export const WritingTab: React.FC = () => {
       {/* Hiragana / Katakana view */}
       {subTab !== 'kanji' ? (
         <>
-          <div className="mb-4 flex gap-1.5 overflow-x-auto pb-1">
+          <div className="mb-3 flex gap-1.5 overflow-x-auto pb-1">
             {(['all', 'gojuon', 'dakuten', 'handakuten', 'yoon'] as const).map((cat) => {
               const active = categoryFilter === cat;
               return (
@@ -153,48 +219,123 @@ export const WritingTab: React.FC = () => {
             })}
           </div>
 
-          <div className="space-y-4">
-            {activeGroups.map((group) => (
-              <section
-                key={group.id}
-                className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+          {/* Multi-select helper bar */}
+          <div className="mb-4 flex items-center justify-between rounded-2xl border border-slate-200/80 bg-white px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-900">
+            <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+              {selectedGroups.length === 0
+                ? 'Selecciona filas para mezclar'
+                : `${selectedGroups.length} ${
+                    selectedGroups.length === 1 ? 'fila seleccionada' : 'filas seleccionadas'
+                  } (${selectedCharsCount} chars)`}
+            </span>
+            <div className="flex items-center gap-2">
+              {selectedGroups.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    triggerLightTapHaptic(hapticsEnabled);
+                    setSelectedGroupIds([]);
+                  }}
+                  className="text-xs font-bold text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                >
+                  Limpiar
+                </button>
+              ) : null}
+              <button
+                type="button"
+                onClick={handleSelectAllVisible}
+                className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-bold text-emerald-600 transition active:scale-95 dark:bg-slate-800 dark:text-emerald-400"
               >
-                <div className="mb-3 flex items-center justify-between gap-2">
-                  <h2 className="text-sm font-extrabold text-slate-800 dark:text-slate-100">
-                    {group.label}
-                  </h2>
-                  <button
-                    type="button"
-                    onClick={() => startGroupQuiz(group)}
-                    className="inline-flex items-center gap-1 rounded-xl bg-emerald-500/15 px-2.5 py-1.5 text-xs font-bold text-emerald-600 transition active:scale-95 dark:text-emerald-400"
-                  >
-                    <Play className="h-3 w-3 fill-current" />
-                    Mini-quiz
-                  </button>
-                </div>
+                {activeGroups.length > 0 &&
+                activeGroups.every((g) => selectedGroupIds.includes(g.id))
+                  ? 'Quitar visibles'
+                  : 'Todas visibles'}
+              </button>
+            </div>
+          </div>
 
-                <div
-                  className={`grid gap-2 ${
-                    group.category === 'yoon' ? 'grid-cols-3' : 'grid-cols-5'
+          <div className={`space-y-4 ${selectedGroups.length > 0 ? 'pb-20' : ''}`}>
+            {activeGroups.map((group) => {
+              const isSelected = selectedGroupIds.includes(group.id);
+              return (
+                <section
+                  key={group.id}
+                  className={`rounded-3xl border-2 bg-white p-4 shadow-sm transition dark:bg-slate-900 ${
+                    isSelected
+                      ? 'border-emerald-500 ring-2 ring-emerald-500/20'
+                      : 'border-slate-200 dark:border-slate-800'
                   }`}
                 >
-                  {group.chars.map((item) => (
-                    <div
-                      key={`${group.id}_${item.char}`}
-                      className="flex flex-col items-center justify-center rounded-2xl border border-slate-100 bg-slate-50 py-2.5 dark:border-slate-800 dark:bg-slate-950/60"
+                  <div className="mb-3 flex items-center justify-between gap-2">
+                    <button
+                      type="button"
+                      onClick={() => toggleGroupSelection(group.id)}
+                      className="flex flex-1 items-center gap-2.5 text-left"
                     >
-                      <span className="font-jp text-xl font-bold text-slate-900 dark:text-white">
-                        {item.char}
+                      <span
+                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border-2 transition ${
+                          isSelected
+                            ? 'border-emerald-500 bg-emerald-500 text-white'
+                            : 'border-slate-300 bg-transparent dark:border-slate-600'
+                        }`}
+                      >
+                        {isSelected ? <Check className="h-3.5 w-3.5 stroke-[3]" /> : null}
                       </span>
-                      <span className="mt-0.5 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-                        {item.romaji}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            ))}
+                      <h2 className="text-sm font-extrabold text-slate-800 dark:text-slate-100">
+                        {group.label}
+                      </h2>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => startGroupQuiz(group)}
+                      className="inline-flex items-center gap-1 rounded-xl bg-emerald-500/15 px-2.5 py-1.5 text-xs font-bold text-emerald-600 transition active:scale-95 dark:text-emerald-400"
+                    >
+                      <Play className="h-3 w-3 fill-current" />
+                      Solo esta
+                    </button>
+                  </div>
+
+                  <div
+                    onClick={() => toggleGroupSelection(group.id)}
+                    className={`grid cursor-pointer gap-2 ${
+                      group.category === 'yoon' ? 'grid-cols-3' : 'grid-cols-5'
+                    }`}
+                  >
+                    {group.chars.map((item) => (
+                      <div
+                        key={`${group.id}_${item.char}`}
+                        className="flex flex-col items-center justify-center rounded-2xl border border-slate-100 bg-slate-50 py-2.5 dark:border-slate-800 dark:bg-slate-950/60"
+                      >
+                        <span className="font-jp text-xl font-bold text-slate-900 dark:text-white">
+                          {item.char}
+                        </span>
+                        <span className="mt-0.5 text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                          {item.romaji}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              );
+            })}
           </div>
+
+          {/* Floating Mixed Quiz Action Button */}
+          {selectedGroups.length > 0 ? (
+            <div className="fixed inset-x-0 bottom-[76px] z-30 px-4">
+              <div className="mx-auto max-w-md">
+                <button
+                  type="button"
+                  onClick={startMixedQuiz}
+                  className="flex w-full items-center justify-center gap-2 rounded-2xl bg-emerald-500 py-3.5 text-sm font-extrabold text-white shadow-lg shadow-emerald-500/30 transition active:scale-[0.98]"
+                >
+                  <Shuffle className="h-4 w-4" />
+                  Iniciar quiz mezclado ({Math.min(15, selectedCharsCount)} preguntas)
+                </button>
+              </div>
+            </div>
+          ) : null}
         </>
       ) : (
         /* Kanji Grid View */
