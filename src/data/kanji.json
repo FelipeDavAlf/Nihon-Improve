@@ -1,0 +1,198 @@
+[
+  {
+    "id": "kj_1",
+    "lessonId": 1,
+    "char": "私",
+    "meaning_es": "yo / privado",
+    "onyomi": ["シ"],
+    "kunyomi": ["わたし", "わたくし"],
+    "examples": [
+      {
+        "word": "私",
+        "reading": "わたし",
+        "romaji": "watashi",
+        "meaning_es": "yo"
+      },
+      {
+        "word": "私たち",
+        "reading": "わたしたち",
+        "romaji": "watashitachi",
+        "meaning_es": "nosotros"
+      }
+    ]
+  },
+  {
+    "id": "kj_2",
+    "lessonId": 1,
+    "char": "人",
+    "meaning_es": "persona",
+    "onyomi": ["ジン", "ニン"],
+    "kunyomi": ["ひと"],
+    "examples": [
+      {
+        "word": "あの人",
+        "reading": "あのひと",
+        "romaji": "ano hito",
+        "meaning_es": "aquella persona"
+      },
+      {
+        "word": "日本人",
+        "reading": "にほんじん",
+        "romaji": "nihonjin",
+        "meaning_es": "persona japonesa"
+      }
+    ]
+  },
+  {
+    "id": "kj_3",
+    "lessonId": 1,
+    "char": "先",
+    "meaning_es": "antes / delante",
+    "onyomi": ["セン"],
+    "kunyomi": ["さき"],
+    "examples": [
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaning_es": "profesor / maestro"
+      }
+    ]
+  },
+  {
+    "id": "kj_4",
+    "lessonId": 1,
+    "char": "生",
+    "meaning_es": "vida / nacimiento",
+    "onyomi": ["セイ", "ショウ"],
+    "kunyomi": ["い.きる", "う.まれる"],
+    "examples": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaning_es": "estudiante"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaning_es": "profesor"
+      }
+    ]
+  },
+  {
+    "id": "kj_5",
+    "lessonId": 1,
+    "char": "学",
+    "meaning_es": "estudio / ciencia",
+    "onyomi": ["ガク"],
+    "kunyomi": ["まな.ぶ"],
+    "examples": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaning_es": "estudiante"
+      },
+      {
+        "word": "大学",
+        "reading": "だいがく",
+        "romaji": "daigaku",
+        "meaning_es": "universidad"
+      }
+    ]
+  },
+  {
+    "id": "kj_6",
+    "lessonId": 1,
+    "char": "社",
+    "meaning_es": "empresa / sociedad",
+    "onyomi": ["シャ"],
+    "kunyomi": ["やしろ"],
+    "examples": [
+      {
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "romaji": "kaishain",
+        "meaning_es": "empleado de empresa"
+      },
+      {
+        "word": "社員",
+        "reading": "しゃいん",
+        "romaji": "shain",
+        "meaning_es": "empleado"
+      }
+    ]
+  },
+  {
+    "id": "kj_7",
+    "lessonId": 1,
+    "char": "員",
+    "meaning_es": "miembro / personal",
+    "onyomi": ["イン"],
+    "kunyomi": [],
+    "examples": [
+      {
+        "word": "銀行員",
+        "reading": "ぎんこういん",
+        "romaji": "ginkouin",
+        "meaning_es": "empleado bancario"
+      },
+      {
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "romaji": "kaishain",
+        "meaning_es": "empleado de empresa"
+      }
+    ]
+  },
+  {
+    "id": "kj_8",
+    "lessonId": 1,
+    "char": "医",
+    "meaning_es": "medicina / doctor",
+    "onyomi": ["イ"],
+    "kunyomi": [],
+    "examples": [
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "romaji": "isha",
+        "meaning_es": "médico"
+      }
+    ]
+  },
+  {
+    "id": "kj_9",
+    "lessonId": 1,
+    "char": "大",
+    "meaning_es": "grande",
+    "onyomi": ["ダイ", "タイ"],
+    "kunyomi": ["おお.きい"],
+    "examples": [
+      {
+        "word": "大学",
+        "reading": "だいがく",
+        "romaji": "daigaku",
+        "meaning_es": "universidad"
+      }
+    ]
+  },
+  {
+    "id": "kj_10",
+    "lessonId": 1,
+    "char": "歳",
+    "meaning_es": "años de edad",
+    "onyomi": ["サイ"],
+    "kunyomi": [],
+    "examples": [
+      {
+        "word": "何歳",
+        "reading": "なんさい",
+        "romaji": "nansai",
+        "meaning_es": "¿cuántos años?"
+      }
+    ]
+  }
+]

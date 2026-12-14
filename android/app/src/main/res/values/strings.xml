@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nihongo Improve</string>
+    <string name="title_activity_main">Nihongo Improve</string>
+    <string name="package_name">com.nihongoimprove.app</string>
+    <string name="custom_url_scheme">com.nihongoimprove.app</string>
+</resources>

@@ -1,0 +1,253 @@
+{
+  "id": 1,
+  "title": "Lección 1: Presentaciones",
+  "description": "Saludos, pronombres y estructura S1はS2です",
+  "vocabulary": [
+    {
+      "id": "l1_v1",
+      "jp": "わたし",
+      "kanji": "私",
+      "romaji": "watashi",
+      "es": "yo",
+      "category": "pronombre"
+    },
+    {
+      "id": "l1_v2",
+      "jp": "あなた",
+      "romaji": "anata",
+      "es": "tú / usted",
+      "category": "pronombre"
+    },
+    {
+      "id": "l1_v3",
+      "jp": "あのひと",
+      "kanji": "あの人",
+      "romaji": "ano hito",
+      "es": "aquella persona",
+      "category": "pronombre"
+    },
+    {
+      "id": "l1_v4",
+      "jp": "せんせい",
+      "kanji": "先生",
+      "romaji": "sensei",
+      "es": "profesor / maestro",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v5",
+      "jp": "きょうし",
+      "kanji": "教師",
+      "romaji": "kyoushi",
+      "es": "docente (propia profesión)",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v6",
+      "jp": "がくせい",
+      "kanji": "学生",
+      "romaji": "gakusei",
+      "es": "estudiante",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v7",
+      "jp": "かいしゃいん",
+      "kanji": "会社員",
+      "romaji": "kaishain",
+      "es": "empleado de empresa",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v8",
+      "jp": "ぎんこういん",
+      "kanji": "銀行員",
+      "romaji": "ginkouin",
+      "es": "empleado bancario",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v9",
+      "jp": "いしゃ",
+      "kanji": "医者",
+      "romaji": "isha",
+      "es": "médico",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v10",
+      "jp": "けんきゅうしゃ",
+      "kanji": "研究者",
+      "romaji": "kenkyuusha",
+      "es": "investigador",
+      "category": "ocupación"
+    },
+    {
+      "id": "l1_v11",
+      "jp": "だいがく",
+      "kanji": "大学",
+      "romaji": "daigaku",
+      "es": "universidad",
+      "category": "lugar"
+    },
+    {
+      "id": "l1_v12",
+      "jp": "びょういん",
+      "kanji": "病院",
+      "romaji": "byouin",
+      "es": "hospital",
+      "category": "lugar"
+    },
+    {
+      "id": "l1_v13",
+      "jp": "だれ",
+      "romaji": "dare",
+      "es": "quién",
+      "category": "interrogativo"
+    },
+    {
+      "id": "l1_v14",
+      "jp": "なんさい",
+      "kanji": "何歳",
+      "romaji": "nansai",
+      "es": "cuántos años",
+      "category": "interrogativo"
+    },
+    {
+      "id": "l1_v15",
+      "jp": "はい",
+      "romaji": "hai",
+      "es": "sí",
+      "category": "expresión"
+    },
+    {
+      "id": "l1_v16",
+      "jp": "いいえ",
+      "romaji": "iie",
+      "es": "no",
+      "category": "expresión"
+    }
+  ],
+  "grammarNotes": [
+    {
+      "pattern": "S1 は S2 です",
+      "summary": "Indica que S1 es el tema principal y S2 lo describe o identifica. La partícula は se pronuncia 'wa' y です funciona como cópula formal ('ser')."
+    },
+    {
+      "pattern": "S1 は S2 じゃありません",
+      "summary": "Forma negativa formal de です ('no es'). En contextos muy formales o escritos se usa ではありません."
+    },
+    {
+      "pattern": "Oración + か",
+      "summary": "Agregar la partícula か al final convierte cualquier afirmación en pregunta sin cambiar el orden de las palabras."
+    },
+    {
+      "pattern": "S1 も S2 です",
+      "summary": "La partícula も ('también') reemplaza a は cuando el predicado S2 ya se aplicó a otro sujeto anterior."
+    },
+    {
+      "pattern": "S1 の S2",
+      "summary": "La partícula の conecta dos sustantivos indicando pertenencia o afiliación (ej. IMC の しゃいん: empleado de IMC)."
+    }
+  ],
+  "sentences": [
+    {
+      "id": "l1_s1",
+      "es": "Yo soy estudiante.",
+      "jp_blocks": ["わたし", "は", "がくせい", "です"],
+      "distractors": ["の", "も", "か"],
+      "romaji": "watashi wa gakusei desu",
+      "focus": "particula_wa"
+    },
+    {
+      "id": "l1_s2",
+      "es": "El Sr. Miller es empleado de empresa.",
+      "jp_blocks": ["ミラーさん", "は", "かいしゃいん", "です"],
+      "distractors": ["の", "いしゃ", "か"],
+      "romaji": "miraa-san wa kaishain desu",
+      "focus": "particula_wa"
+    },
+    {
+      "id": "l1_s3",
+      "es": "El Sr. Santos no es estudiante.",
+      "jp_blocks": ["サントスさん", "は", "がくせい", "じゃありません"],
+      "distractors": ["です", "も", "か"],
+      "romaji": "santosu-san wa gakusei ja arimasen",
+      "focus": "forma_negativa"
+    },
+    {
+      "id": "l1_s4",
+      "es": "¿El Sr. Miller es empleado de empresa?",
+      "jp_blocks": ["ミラーさん", "は", "かいしゃいん", "です", "か"],
+      "distractors": ["の", "も", "だれ"],
+      "romaji": "miraa-san wa kaishain desu ka",
+      "focus": "particula_ka"
+    },
+    {
+      "id": "l1_s5",
+      "es": "El Sr. Gupta también es empleado de empresa.",
+      "jp_blocks": ["グプタさん", "も", "かいしゃいん", "です"],
+      "distractors": ["は", "の", "か"],
+      "romaji": "guputa-san mo kaishain desu",
+      "focus": "particula_mo"
+    },
+    {
+      "id": "l1_s6",
+      "es": "El Sr. Miller es empleado de IMC.",
+      "jp_blocks": ["ミラーさん", "は", "IMC", "の", "しゃいん", "です"],
+      "distractors": ["も", "か", "だれ"],
+      "romaji": "miraa-san wa IMC no shain desu",
+      "focus": "particula_no"
+    }
+  ],
+  "fillBlanks": [
+    {
+      "id": "l1_f1",
+      "prompt_jp": "ミラーさん ___ かいしゃいんです。",
+      "prompt_es": "El Sr. Miller es empleado de empresa.",
+      "answer": "は",
+      "options": ["は", "の", "を", "へ"],
+      "explanation": "Se usa は para marcar el tema principal de la oración."
+    },
+    {
+      "id": "l1_f2",
+      "prompt_jp": "ミラーさんは IMC ___ しゃいんです。",
+      "prompt_es": "El Sr. Miller es empleado de IMC.",
+      "answer": "の",
+      "options": ["は", "の", "も", "か"],
+      "explanation": "La partícula の conecta dos sustantivos para indicar pertenencia o afiliación."
+    },
+    {
+      "id": "l1_f3",
+      "prompt_jp": "グプタさん ___ かいしゃいんです。",
+      "prompt_es": "El Sr. Gupta también es empleado de empresa.",
+      "answer": "も",
+      "options": ["は", "の", "も", "か"],
+      "explanation": "Se usa も ('también') en lugar de は cuando se repite el mismo predicado."
+    },
+    {
+      "id": "l1_f4",
+      "prompt_jp": "あなたは がくせいです ___。",
+      "prompt_es": "¿Eres estudiante?",
+      "answer": "か",
+      "options": ["は", "の", "も", "か"],
+      "explanation": "La partícula か al final transforma la oración en una pregunta."
+    },
+    {
+      "id": "l1_f5",
+      "prompt_jp": "わたしは いしゃ ___。",
+      "prompt_es": "Yo no soy médico.",
+      "answer": "じゃありません",
+      "options": ["です", "じゃありません", "ですか", "の"],
+      "explanation": "じゃありません es la forma negativa formal de です ('no soy')."
+    },
+    {
+      "id": "l1_f6",
+      "prompt_jp": "あのひとは ___ ですか。",
+      "prompt_es": "¿Quién es aquella persona?",
+      "answer": "だれ",
+      "options": ["だれ", "なんさい", "はい", "わたし"],
+      "explanation": "だれ significa 'quién' y se usa para preguntar por la identidad de una persona."
+    }
+  ]
+}

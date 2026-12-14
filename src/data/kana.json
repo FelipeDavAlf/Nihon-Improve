@@ -1,0 +1,466 @@
+{
+  "hiragana": [
+    {
+      "id": "h_a",
+      "label": "Vocales (A)",
+      "category": "gojuon",
+      "chars": [
+        { "char": "あ", "romaji": "a" },
+        { "char": "い", "romaji": "i" },
+        { "char": "う", "romaji": "u" },
+        { "char": "え", "romaji": "e" },
+        { "char": "お", "romaji": "o" }
+      ]
+    },
+    {
+      "id": "h_k",
+      "label": "Fila K",
+      "category": "gojuon",
+      "chars": [
+        { "char": "か", "romaji": "ka" },
+        { "char": "き", "romaji": "ki" },
+        { "char": "く", "romaji": "ku" },
+        { "char": "け", "romaji": "ke" },
+        { "char": "こ", "romaji": "ko" }
+      ]
+    },
+    {
+      "id": "h_s",
+      "label": "Fila S",
+      "category": "gojuon",
+      "chars": [
+        { "char": "さ", "romaji": "sa" },
+        { "char": "し", "romaji": "shi" },
+        { "char": "す", "romaji": "su" },
+        { "char": "せ", "romaji": "se" },
+        { "char": "そ", "romaji": "so" }
+      ]
+    },
+    {
+      "id": "h_t",
+      "label": "Fila T",
+      "category": "gojuon",
+      "chars": [
+        { "char": "た", "romaji": "ta" },
+        { "char": "ち", "romaji": "chi" },
+        { "char": "つ", "romaji": "tsu" },
+        { "char": "て", "romaji": "te" },
+        { "char": "と", "romaji": "to" }
+      ]
+    },
+    {
+      "id": "h_n",
+      "label": "Fila N",
+      "category": "gojuon",
+      "chars": [
+        { "char": "な", "romaji": "na" },
+        { "char": "に", "romaji": "ni" },
+        { "char": "ぬ", "romaji": "nu" },
+        { "char": "ね", "romaji": "ne" },
+        { "char": "の", "romaji": "no" }
+      ]
+    },
+    {
+      "id": "h_h",
+      "label": "Fila H",
+      "category": "gojuon",
+      "chars": [
+        { "char": "は", "romaji": "ha" },
+        { "char": "ひ", "romaji": "hi" },
+        { "char": "ふ", "romaji": "fu" },
+        { "char": "へ", "romaji": "he" },
+        { "char": "ほ", "romaji": "ho" }
+      ]
+    },
+    {
+      "id": "h_m",
+      "label": "Fila M",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ま", "romaji": "ma" },
+        { "char": "み", "romaji": "mi" },
+        { "char": "む", "romaji": "mu" },
+        { "char": "め", "romaji": "me" },
+        { "char": "も", "romaji": "mo" }
+      ]
+    },
+    {
+      "id": "h_y",
+      "label": "Fila Y",
+      "category": "gojuon",
+      "chars": [
+        { "char": "や", "romaji": "ya" },
+        { "char": "ゆ", "romaji": "yu" },
+        { "char": "よ", "romaji": "yo" }
+      ]
+    },
+    {
+      "id": "h_r",
+      "label": "Fila R",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ら", "romaji": "ra" },
+        { "char": "り", "romaji": "ri" },
+        { "char": "る", "romaji": "ru" },
+        { "char": "れ", "romaji": "re" },
+        { "char": "ろ", "romaji": "ro" }
+      ]
+    },
+    {
+      "id": "h_wn",
+      "label": "Fila W / N",
+      "category": "gojuon",
+      "chars": [
+        { "char": "わ", "romaji": "wa" },
+        { "char": "を", "romaji": "wo" },
+        { "char": "ん", "romaji": "n" }
+      ]
+    },
+    {
+      "id": "h_g",
+      "label": "Dakuten G",
+      "category": "dakuten",
+      "chars": [
+        { "char": "が", "romaji": "ga" },
+        { "char": "ぎ", "romaji": "gi" },
+        { "char": "ぐ", "romaji": "gu" },
+        { "char": "げ", "romaji": "ge" },
+        { "char": "ご", "romaji": "go" }
+      ]
+    },
+    {
+      "id": "h_z",
+      "label": "Dakuten Z",
+      "category": "dakuten",
+      "chars": [
+        { "char": "ざ", "romaji": "za" },
+        { "char": "じ", "romaji": "ji" },
+        { "char": "ず", "romaji": "zu" },
+        { "char": "ぜ", "romaji": "ze" },
+        { "char": "ぞ", "romaji": "zo" }
+      ]
+    },
+    {
+      "id": "h_d",
+      "label": "Dakuten D",
+      "category": "dakuten",
+      "chars": [
+        { "char": "だ", "romaji": "da" },
+        { "char": "ぢ", "romaji": "ji" },
+        { "char": "づ", "romaji": "zu" },
+        { "char": "で", "romaji": "de" },
+        { "char": "ど", "romaji": "do" }
+      ]
+    },
+    {
+      "id": "h_b",
+      "label": "Dakuten B",
+      "category": "dakuten",
+      "chars": [
+        { "char": "ば", "romaji": "ba" },
+        { "char": "び", "romaji": "bi" },
+        { "char": "ぶ", "romaji": "bu" },
+        { "char": "べ", "romaji": "be" },
+        { "char": "ぼ", "romaji": "bo" }
+      ]
+    },
+    {
+      "id": "h_p",
+      "label": "Handakuten P",
+      "category": "handakuten",
+      "chars": [
+        { "char": "ぱ", "romaji": "pa" },
+        { "char": "ぴ", "romaji": "pi" },
+        { "char": "ぷ", "romaji": "pu" },
+        { "char": "ぺ", "romaji": "pe" },
+        { "char": "ぽ", "romaji": "po" }
+      ]
+    },
+    {
+      "id": "h_yoon_1",
+      "label": "Yōon (KY / SH / CH)",
+      "category": "yoon",
+      "chars": [
+        { "char": "きゃ", "romaji": "kya" },
+        { "char": "きゅ", "romaji": "kyu" },
+        { "char": "きょ", "romaji": "kyo" },
+        { "char": "しゃ", "romaji": "sha" },
+        { "char": "しゅ", "romaji": "shu" },
+        { "char": "しょ", "romaji": "sho" },
+        { "char": "ちゃ", "romaji": "cha" },
+        { "char": "ちゅ", "romaji": "chu" },
+        { "char": "ちょ", "romaji": "cho" }
+      ]
+    },
+    {
+      "id": "h_yoon_2",
+      "label": "Yōon (NY / HY / MY / RY)",
+      "category": "yoon",
+      "chars": [
+        { "char": "にゃ", "romaji": "nya" },
+        { "char": "にゅ", "romaji": "nyu" },
+        { "char": "にょ", "romaji": "nyo" },
+        { "char": "ひゃ", "romaji": "hya" },
+        { "char": "ひゅ", "romaji": "hyu" },
+        { "char": "ひょ", "romaji": "hyo" },
+        { "char": "みゃ", "romaji": "mya" },
+        { "char": "みゅ", "romaji": "myu" },
+        { "char": "みょ", "romaji": "myo" },
+        { "char": "りゃ", "romaji": "rya" },
+        { "char": "りゅ", "romaji": "ryu" },
+        { "char": "りょ", "romaji": "ryo" }
+      ]
+    },
+    {
+      "id": "h_yoon_3",
+      "label": "Yōon Sonoros (GY / J / BY / PY)",
+      "category": "yoon",
+      "chars": [
+        { "char": "ぎゃ", "romaji": "gya" },
+        { "char": "ぎゅ", "romaji": "gyu" },
+        { "char": "ぎょ", "romaji": "gyo" },
+        { "char": "じゃ", "romaji": "ja" },
+        { "char": "じゅ", "romaji": "ju" },
+        { "char": "じょ", "romaji": "jo" },
+        { "char": "びゃ", "romaji": "bya" },
+        { "char": "びゅ", "romaji": "byu" },
+        { "char": "びょ", "romaji": "byo" },
+        { "char": "ぴゃ", "romaji": "pya" },
+        { "char": "ぴゅ", "romaji": "pyu" },
+        { "char": "ぴょ", "romaji": "pyo" }
+      ]
+    }
+  ],
+  "katakana": [
+    {
+      "id": "k_a",
+      "label": "Vocales (A)",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ア", "romaji": "a" },
+        { "char": "イ", "romaji": "i" },
+        { "char": "ウ", "romaji": "u" },
+        { "char": "エ", "romaji": "e" },
+        { "char": "オ", "romaji": "o" }
+      ]
+    },
+    {
+      "id": "k_k",
+      "label": "Fila K",
+      "category": "gojuon",
+      "chars": [
+        { "char": "カ", "romaji": "ka" },
+        { "char": "キ", "romaji": "ki" },
+        { "char": "ク", "romaji": "ku" },
+        { "char": "ケ", "romaji": "ke" },
+        { "char": "コ", "romaji": "ko" }
+      ]
+    },
+    {
+      "id": "k_s",
+      "label": "Fila S",
+      "category": "gojuon",
+      "chars": [
+        { "char": "サ", "romaji": "sa" },
+        { "char": "シ", "romaji": "shi" },
+        { "char": "ス", "romaji": "su" },
+        { "char": "セ", "romaji": "se" },
+        { "char": "ソ", "romaji": "so" }
+      ]
+    },
+    {
+      "id": "k_t",
+      "label": "Fila T",
+      "category": "gojuon",
+      "chars": [
+        { "char": "タ", "romaji": "ta" },
+        { "char": "チ", "romaji": "chi" },
+        { "char": "ツ", "romaji": "tsu" },
+        { "char": "テ", "romaji": "te" },
+        { "char": "ト", "romaji": "to" }
+      ]
+    },
+    {
+      "id": "k_n",
+      "label": "Fila N",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ナ", "romaji": "na" },
+        { "char": "ニ", "romaji": "ni" },
+        { "char": "ヌ", "romaji": "nu" },
+        { "char": "ネ", "romaji": "ne" },
+        { "char": "ノ", "romaji": "no" }
+      ]
+    },
+    {
+      "id": "k_h",
+      "label": "Fila H",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ハ", "romaji": "ha" },
+        { "char": "ヒ", "romaji": "hi" },
+        { "char": "フ", "romaji": "fu" },
+        { "char": "ヘ", "romaji": "he" },
+        { "char": "ホ", "romaji": "ho" }
+      ]
+    },
+    {
+      "id": "k_m",
+      "label": "Fila M",
+      "category": "gojuon",
+      "chars": [
+        { "char": "マ", "romaji": "ma" },
+        { "char": "ミ", "romaji": "mi" },
+        { "char": "ム", "romaji": "mu" },
+        { "char": "メ", "romaji": "me" },
+        { "char": "モ", "romaji": "mo" }
+      ]
+    },
+    {
+      "id": "k_y",
+      "label": "Fila Y",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ヤ", "romaji": "ya" },
+        { "char": "ユ", "romaji": "yu" },
+        { "char": "ヨ", "romaji": "yo" }
+      ]
+    },
+    {
+      "id": "k_r",
+      "label": "Fila R",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ラ", "romaji": "ra" },
+        { "char": "リ", "romaji": "ri" },
+        { "char": "ル", "romaji": "ru" },
+        { "char": "レ", "romaji": "re" },
+        { "char": "ロ", "romaji": "ro" }
+      ]
+    },
+    {
+      "id": "k_wn",
+      "label": "Fila W / N",
+      "category": "gojuon",
+      "chars": [
+        { "char": "ワ", "romaji": "wa" },
+        { "char": "ヲ", "romaji": "wo" },
+        { "char": "ン", "romaji": "n" }
+      ]
+    },
+    {
+      "id": "k_g",
+      "label": "Dakuten G",
+      "category": "dakuten",
+      "chars": [
+        { "char": "ガ", "romaji": "ga" },
+        { "char": "ギ", "romaji": "gi" },
+        { "char": "グ", "romaji": "gu" },
+        { "char": "ゲ", "romaji": "ge" },
+        { "char": "ゴ", "romaji": "go" }
+      ]
+    },
+    {
+      "id": "k_z",
+      "label": "Dakuten Z",
+      "category": "dakuten",
+      "chars": [
+        { "char": "ザ", "romaji": "za" },
+        { "char": "ジ", "romaji": "ji" },
+        { "char": "ズ", "romaji": "zu" },
+        { "char": "ゼ", "romaji": "ze" },
+        { "char": "ゾ", "romaji": "zo" }
+      ]
+    },
+    {
+      "id": "k_d",
+      "label": "Dakuten D",
+      "category": "dakuten",
+      "chars": [
+        { "char": "ダ", "romaji": "da" },
+        { "char": "ヂ", "romaji": "ji" },
+        { "char": "ヅ", "romaji": "zu" },
+        { "char": "デ", "romaji": "de" },
+        { "char": "ド", "romaji": "do" }
+      ]
+    },
+    {
+      "id": "k_b",
+      "label": "Dakuten B",
+      "category": "dakuten",
+      "chars": [
+        { "char": "バ", "romaji": "ba" },
+        { "char": "ビ", "romaji": "bi" },
+        { "char": "ブ", "romaji": "bu" },
+        { "char": "ベ", "romaji": "be" },
+        { "char": "ボ", "romaji": "bo" }
+      ]
+    },
+    {
+      "id": "k_p",
+      "label": "Handakuten P",
+      "category": "handakuten",
+      "chars": [
+        { "char": "パ", "romaji": "pa" },
+        { "char": "ピ", "romaji": "pi" },
+        { "char": "プ", "romaji": "pu" },
+        { "char": "ペ", "romaji": "pe" },
+        { "char": "ポ", "romaji": "po" }
+      ]
+    },
+    {
+      "id": "k_yoon_1",
+      "label": "Yōon (KY / SH / CH)",
+      "category": "yoon",
+      "chars": [
+        { "char": "キャ", "romaji": "kya" },
+        { "char": "キュ", "romaji": "kyu" },
+        { "char": "キョ", "romaji": "kyo" },
+        { "char": "シャ", "romaji": "sha" },
+        { "char": "シュ", "romaji": "shu" },
+        { "char": "ショ", "romaji": "sho" },
+        { "char": "チャ", "romaji": "cha" },
+        { "char": "チュ", "romaji": "chu" },
+        { "char": "チョ", "romaji": "cho" }
+      ]
+    },
+    {
+      "id": "k_yoon_2",
+      "label": "Yōon (NY / HY / MY / RY)",
+      "category": "yoon",
+      "chars": [
+        { "char": "ニャ", "romaji": "nya" },
+        { "char": "ニュ", "romaji": "nyu" },
+        { "char": "ニョ", "romaji": "nyo" },
+        { "char": "ヒャ", "romaji": "hya" },
+        { "char": "ヒュ", "romaji": "hyu" },
+        { "char": "ヒョ", "romaji": "hyo" },
+        { "char": "ミャ", "romaji": "mya" },
+        { "char": "ミュ", "romaji": "myu" },
+        { "char": "ミョ", "romaji": "myo" },
+        { "char": "リャ", "romaji": "rya" },
+        { "char": "リュ", "romaji": "ryu" },
+        { "char": "リョ", "romaji": "ryo" }
+      ]
+    },
+    {
+      "id": "k_yoon_3",
+      "label": "Yōon Sonoros (GY / J / BY / PY)",
+      "category": "yoon",
+      "chars": [
+        { "char": "ギャ", "romaji": "gya" },
+        { "char": "ギュ", "romaji": "gyu" },
+        { "char": "ギョ", "romaji": "gyo" },
+        { "char": "ジャ", "romaji": "ja" },
+        { "char": "ジュ", "romaji": "ju" },
+        { "char": "ジョ", "romaji": "jo" },
+        { "char": "ビャ", "romaji": "bya" },
+        { "char": "ビュ", "romaji": "byu" },
+        { "char": "ビョ", "romaji": "byo" },
+        { "char": "ピャ", "romaji": "pya" },
+        { "char": "ピュ", "romaji": "pyu" },
+        { "char": "ピョ", "romaji": "pyo" }
+      ]
+    }
+  ]
+}
